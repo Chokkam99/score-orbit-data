@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-11-28",
+  "updatedOn": "2026-11-29",
   "sport": "BADMINTON",
   "names": [
     {
@@ -65260,7 +65260,7 @@
       "start": "2026-11-24",
       "end": "2026-11-29",
       "status": "IN_PROGRESS",
-      "coverage": "Wikipedia draw page. Quarterfinals complete, semifinals scheduled; per-match dates/times are not shown on the page, so all matches are recorded without a date or time, and a few qualifiers who replaced originally entered players are not confirmed beyond the draw.",
+      "coverage": "Wikipedia draw page. Semifinals complete in all five events; finals set in women's singles and women's doubles, not yet played. Dates/times for individual matches are not shown on the draw page.",
       "entries": [
         {
           "country": "SGP",
@@ -66386,6 +66386,30 @@
               "scores": [],
               "date": null,
               "time": null
+            },
+            {
+              "round": "SF",
+              "outcome": "LOSS",
+              "opponent": [
+                "Tanvi Sharma"
+              ],
+              "opponentCountry": "IND",
+              "scores": [
+                [
+                  21,
+                  11
+                ],
+                [
+                  10,
+                  21
+                ],
+                [
+                  13,
+                  21
+                ]
+              ],
+              "date": null,
+              "time": null
             }
           ]
         },
@@ -66563,6 +66587,41 @@
                 "Unnati Hooda"
               ],
               "opponentCountry": "IND",
+              "scores": [],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "SF",
+              "outcome": "WIN",
+              "opponent": [
+                "Unnati Hooda"
+              ],
+              "opponentCountry": "IND",
+              "scores": [
+                [
+                  11,
+                  21
+                ],
+                [
+                  21,
+                  10
+                ],
+                [
+                  21,
+                  13
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "F",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Supanida Katethong"
+              ],
+              "opponentCountry": "THA",
               "scores": [],
               "date": null,
               "time": null
@@ -67218,6 +67277,43 @@
                 "Yevheniia Kantemyr"
               ],
               "opponentCountry": "UKR",
+              "scores": [],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "SF",
+              "outcome": "WIN",
+              "opponent": [
+                "Polina Buhrova",
+                "Yevheniia Kantemyr"
+              ],
+              "opponentCountry": "UKR",
+              "scores": [
+                [
+                  13,
+                  21
+                ],
+                [
+                  21,
+                  10
+                ],
+                [
+                  21,
+                  12
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "F",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Isyana Syahira Meida",
+                "Rinjani Kwinnara Nastine"
+              ],
+              "opponentCountry": "INA",
               "scores": [],
               "date": null,
               "time": null
@@ -68620,6 +68716,27 @@
               "scores": [],
               "date": null,
               "time": null
+            },
+            {
+              "round": "SF",
+              "outcome": "LOSS",
+              "opponent": [
+                "Wee Yee Hern",
+                "Vannee Gobi"
+              ],
+              "opponentCountry": "MAS",
+              "scores": [
+                [
+                  17,
+                  21
+                ],
+                [
+                  18,
+                  21
+                ]
+              ],
+              "date": null,
+              "time": null
             }
           ]
         },
@@ -68938,10 +69055,10 @@
         {
           "label": "2026 Syed Modi International (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/2026_Syed_Modi_International",
-          "readOn": "2026-11-28"
+          "readOn": "2026-11-29"
         }
       ],
-      "notes": "Day 3 (27 Nov): second round complete in all five events; quarter-final pairings set, not yet played. Dates/times for individual matches are not shown on the draw page. One mixed-doubles opponent pair in the second round (FRA/DEN) has players from two different countries; opponentCountry is left null rather than guessed."
+      "notes": "Day 5 (29 Nov, semifinals): no India/Singapore entry reached the semifinals in men's singles, men's doubles or mixed doubles after the XD pair lost in the semifinal. Women's singles and women's doubles each have an India finalist against a non-India/Singapore opponent; the final had not been played as of this read."
     }
   ]
 }
