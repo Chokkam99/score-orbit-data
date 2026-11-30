@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-11-29",
+  "updatedOn": "2026-11-30",
   "sport": "BADMINTON",
   "names": [
     {
@@ -65264,8 +65264,8 @@
       "timeZone": "Asia/Kolkata",
       "start": "2026-11-24",
       "end": "2026-11-29",
-      "status": "IN_PROGRESS",
-      "coverage": "Wikipedia draw page. Semifinals complete in all five events; finals set in women's singles and women's doubles, not yet played. Dates/times for individual matches are not shown on the draw page.",
+      "status": "FINISHED",
+      "coverage": "Wikipedia draw page. Full results for all rounds including finals.",
       "entries": [
         {
           "country": "SGP",
@@ -65370,17 +65370,6 @@
                   12
                 ]
               ],
-              "date": null,
-              "time": null
-            },
-            {
-              "round": "QF",
-              "outcome": "SCHEDULED",
-              "opponent": [
-                "Prahdiska Bagas Shujiwo"
-              ],
-              "opponentCountry": "INA",
-              "scores": [],
               "date": null,
               "time": null
             },
@@ -65924,17 +65913,6 @@
             },
             {
               "round": "QF",
-              "outcome": "SCHEDULED",
-              "opponent": [
-                "Riko Gunji"
-              ],
-              "opponentCountry": "JPN",
-              "scores": [],
-              "date": null,
-              "time": null
-            },
-            {
-              "round": "QF",
               "outcome": "LOSS",
               "opponent": [
                 "Riko Gunji"
@@ -66213,17 +66191,6 @@
             },
             {
               "round": "QF",
-              "outcome": "SCHEDULED",
-              "opponent": [
-                "Unnati Hooda"
-              ],
-              "opponentCountry": "IND",
-              "scores": [],
-              "date": null,
-              "time": null
-            },
-            {
-              "round": "QF",
               "outcome": "LOSS",
               "opponent": [
                 "Unnati Hooda"
@@ -66348,17 +66315,6 @@
             },
             {
               "round": "QF",
-              "outcome": "SCHEDULED",
-              "opponent": [
-                "Anmol Kharb"
-              ],
-              "opponentCountry": "IND",
-              "scores": [],
-              "date": null,
-              "time": null
-            },
-            {
-              "round": "QF",
               "outcome": "WIN",
               "opponent": [
                 "Anmol Kharb"
@@ -66378,17 +66334,6 @@
                   18
                 ]
               ],
-              "date": null,
-              "time": null
-            },
-            {
-              "round": "SF",
-              "outcome": "SCHEDULED",
-              "opponent": [
-                "Tanvi Sharma"
-              ],
-              "opponentCountry": "IND",
-              "scores": [],
               "date": null,
               "time": null
             },
@@ -66552,17 +66497,6 @@
             },
             {
               "round": "QF",
-              "outcome": "SCHEDULED",
-              "opponent": [
-                "Ni Kadek Dhinda Amartya Pratiwi"
-              ],
-              "opponentCountry": "INA",
-              "scores": [],
-              "date": null,
-              "time": null
-            },
-            {
-              "round": "QF",
               "outcome": "WIN",
               "opponent": [
                 "Mutiara Ayu Puspitasari"
@@ -66582,17 +66516,6 @@
                   18
                 ]
               ],
-              "date": null,
-              "time": null
-            },
-            {
-              "round": "SF",
-              "outcome": "SCHEDULED",
-              "opponent": [
-                "Unnati Hooda"
-              ],
-              "opponentCountry": "IND",
-              "scores": [],
               "date": null,
               "time": null
             },
@@ -66622,12 +66545,25 @@
             },
             {
               "round": "F",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Supanida Katethong"
               ],
               "opponentCountry": "THA",
-              "scores": [],
+              "scores": [
+                [
+                  21,
+                  11
+                ],
+                [
+                  12,
+                  21
+                ],
+                [
+                  15,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -66685,18 +66621,6 @@
                   21
                 ]
               ],
-              "date": null,
-              "time": null
-            },
-            {
-              "round": "QF",
-              "outcome": "SCHEDULED",
-              "opponent": [
-                "Raymond Indra",
-                "Nikolaus Joaquin"
-              ],
-              "opponentCountry": "INA",
-              "scores": [],
               "date": null,
               "time": null
             },
@@ -66872,18 +66796,6 @@
                   20
                 ]
               ],
-              "date": null,
-              "time": null
-            },
-            {
-              "round": "QF",
-              "outcome": "SCHEDULED",
-              "opponent": [
-                "Chaloempon Charoenkitamorn",
-                "Worrapol Thongsa-nga"
-              ],
-              "opponentCountry": "THA",
-              "scores": [],
               "date": null,
               "time": null
             },
@@ -67252,36 +67164,12 @@
             },
             {
               "round": "QF",
-              "outcome": "SCHEDULED",
-              "opponent": [
-                "Margot Lambert",
-                "Camille Pognante"
-              ],
-              "opponentCountry": "FRA",
-              "scores": [],
-              "date": null,
-              "time": null
-            },
-            {
-              "round": "QF",
               "outcome": "WALKOVER_WIN",
               "opponent": [
                 "Margot Lambert",
                 "Camille Pognante"
               ],
               "opponentCountry": "FRA",
-              "scores": [],
-              "date": null,
-              "time": null
-            },
-            {
-              "round": "SF",
-              "outcome": "SCHEDULED",
-              "opponent": [
-                "Polina Buhrova",
-                "Yevheniia Kantemyr"
-              ],
-              "opponentCountry": "UKR",
               "scores": [],
               "date": null,
               "time": null
@@ -67313,13 +67201,26 @@
             },
             {
               "round": "F",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Isyana Syahira Meida",
                 "Rinjani Kwinnara Nastine"
               ],
               "opponentCountry": "INA",
-              "scores": [],
+              "scores": [
+                [
+                  24,
+                  22
+                ],
+                [
+                  12,
+                  21
+                ],
+                [
+                  19,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -67611,18 +67512,6 @@
                   19
                 ]
               ],
-              "date": null,
-              "time": null
-            },
-            {
-              "round": "QF",
-              "outcome": "SCHEDULED",
-              "opponent": [
-                "Polina Buhrova",
-                "Yevheniia Kantemyr"
-              ],
-              "opponentCountry": "UKR",
-              "scores": [],
               "date": null,
               "time": null
             },
@@ -68585,18 +68474,6 @@
             },
             {
               "round": "QF",
-              "outcome": "SCHEDULED",
-              "opponent": [
-                "Sathwik Reddy Kanapuram",
-                "Reshika Uthayasooriyan"
-              ],
-              "opponentCountry": "IND",
-              "scores": [],
-              "date": null,
-              "time": null
-            },
-            {
-              "round": "QF",
               "outcome": "LOSS",
               "opponent": [
                 "Sathwik Reddy Kanapuram",
@@ -68679,18 +68556,6 @@
             },
             {
               "round": "QF",
-              "outcome": "SCHEDULED",
-              "opponent": [
-                "Viraj Kuvale",
-                "Rutaparna Panda"
-              ],
-              "opponentCountry": "IND",
-              "scores": [],
-              "date": null,
-              "time": null
-            },
-            {
-              "round": "QF",
               "outcome": "WIN",
               "opponent": [
                 "Viraj Kuvale",
@@ -68707,18 +68572,6 @@
                   14
                 ]
               ],
-              "date": null,
-              "time": null
-            },
-            {
-              "round": "SF",
-              "outcome": "SCHEDULED",
-              "opponent": [
-                "Wee Yee Hern",
-                "Vannee Gobi"
-              ],
-              "opponentCountry": "MAS",
-              "scores": [],
               "date": null,
               "time": null
             },
@@ -69060,7 +68913,7 @@
         {
           "label": "2026 Syed Modi International (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/2026_Syed_Modi_International",
-          "readOn": "2026-11-29"
+          "readOn": "2026-11-30"
         }
       ],
       "notes": "Day 5 (29 Nov, semifinals): no India/Singapore entry reached the semifinals in men's singles, men's doubles or mixed doubles after the XD pair lost in the semifinal. Women's singles and women's doubles each have an India finalist against a non-India/Singapore opponent; the final had not been played as of this read."
