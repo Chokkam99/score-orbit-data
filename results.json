@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-06",
+  "updatedOn": "2026-12-07",
   "sport": "BADMINTON",
   "names": [
     {
@@ -68931,8 +68931,8 @@
       "timeZone": "Asia/Kolkata",
       "start": "2026-12-01",
       "end": "2026-12-06",
-      "status": "IN_PROGRESS",
-      "coverage": "Wikipedia draw page. Men's singles and women's singles finals set (Rounak Chouhan vs Arnaud Merkle; Tanvi Sharma vs Isharani Baruah); men's doubles, women's doubles and mixed doubles finished without IND/SGP entries past the quarter-finals. No match dates or times are shown by the source, and a few draw slots (qualifier placeholders) have no opponent named yet and are left out.",
+      "status": "FINISHED",
+      "coverage": "Wikipedia draw page, full results through the final. Men's singles: Arnaud Merkle (FRA) beat Rounak Chouhan in the final. Women's singles: Isharani Baruah beat Tanvi Sharma in the final. Men's doubles, women's doubles and mixed doubles finished without IND/SGP entries past the quarter-finals. No match dates or times are shown by the source, and a few draw slots (qualifier placeholders) have no opponent named yet and are left out.",
       "entries": [
         {
           "country": "IND",
@@ -70587,12 +70587,21 @@
             },
             {
               "round": "F",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Arnaud Merklé"
               ],
               "opponentCountry": "FRA",
-              "scores": [],
+              "scores": [
+                [
+                  13,
+                  21
+                ],
+                [
+                  19,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -72225,12 +72234,21 @@
             },
             {
               "round": "F",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Tanvi Sharma"
               ],
               "opponentCountry": "IND",
-              "scores": [],
+              "scores": [
+                [
+                  21,
+                  15
+                ],
+                [
+                  21,
+                  12
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -72742,12 +72760,21 @@
             },
             {
               "round": "F",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Isharani Baruah"
               ],
               "opponentCountry": "IND",
-              "scores": [],
+              "scores": [
+                [
+                  15,
+                  21
+                ],
+                [
+                  12,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -73615,7 +73642,7 @@
         {
           "label": "2026 Guwahati Masters (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/2026_Guwahati_Masters",
-          "readOn": "2026-12-06"
+          "readOn": "2026-12-07"
         }
       ]
     }
