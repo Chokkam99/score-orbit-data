@@ -1,55 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-07",
+  "updatedOn": "2026-12-09",
   "sport": "BADMINTON",
   "events": [
-    {
-      "id": "bwf-upcoming:odisha-masters-2026",
-      "name": "Odisha Masters 2026",
-      "shortName": "Odisha Masters",
-      "sport": "BADMINTON",
-      "ageCategory": "SENIOR",
-      "level": "TOUR",
-      "officialTierName": "HSBC BWF World Tour Super 100",
-      "location": "Cuttack, India",
-      "start": "2026-12-08",
-      "end": "2026-12-13",
-      "entriesPublished": false,
-      "entries": [],
-      "sources": [
-        {
-          "label": "2026 BWF World Tour (Wikipedia)",
-          "url": "https://en.wikipedia.org/wiki/2026_BWF_World_Tour",
-          "readOn": "2026-09-26"
-        }
-      ],
-      "notes": "Access blocked, unverified: India's home tournament, so entries are expected to include a large Indian contingent, but BWF's tournament pages returned HTTP 403 and no confirmed entry list was found elsewhere as of the read date."
-    },
-    {
-      "id": "bwf-upcoming:world-tour-finals-2026",
-      "name": "BWF World Tour Finals 2026",
-      "shortName": "World Tour Finals",
-      "sport": "BADMINTON",
-      "ageCategory": "SENIOR",
-      "level": "MAJOR",
-      "officialTierName": "HSBC BWF World Tour Finals",
-      "location": "Hangzhou, China",
-      "start": "2026-12-09",
-      "end": "2026-12-13",
-      "entriesPublished": true,
-      "entries": [
-        {"country": "IND", "discipline": "MS", "athletes": ["Lakshya Sen"], "seed": null},
-        {"country": "IND", "discipline": "WS", "athletes": ["P. V. Sindhu"], "seed": null}
-      ],
-      "sources": [
-        {
-          "label": "2026 BWF World Tour Finals (Wikipedia)",
-          "url": "https://en.wikipedia.org/wiki/2026_BWF_World_Tour_Finals",
-          "readOn": "2026-11-30"
-        }
-      ],
-      "notes": "The page lists the field by current BWF World Ranking (top 8 per discipline are eligible), not as a separately confirmed qualifier list; Lakshya Sen (rank 6, MS) and P. V. Sindhu (rank 5, WS) are the only IND or SGP players shown. This can still change before the field is finalised, so treat the two names as provisional."
-    },
     {
       "id": "bwf-upcoming:singapore-junior-international-series-2026",
       "name": "Singapore Junior International Series 2026",
@@ -67,10 +20,10 @@
         {
           "label": "Singapore Junior International Series 2026 - Badminton Asia calendar",
           "url": "https://badmintonasia.org/calendar/singapore-junior-international-series-2026/",
-          "readOn": "2026-09-26"
+          "readOn": "2026-12-09"
         }
       ],
-      "notes": "Hosted in Singapore, so Singaporean entries are expected, but the calendar page only shows administrative details (entry deadlines, prize money); no player entry list was published as of the read date."
+      "notes": "Hosted in Singapore, so Singaporean entries are expected, but the Badminton Asia calendar page (rechecked 2026-12-09, event already under way) still shows only administrative details; no player entry list has been published."
     },
     {
       "id": "bwf-upcoming:malaysia-open-2027",
@@ -339,30 +292,6 @@
         }
       ],
       "notes": "No entry list published yet; the 2027 All England Open's own Wikipedia page does not exist yet."
-    },
-    {
-      "id": "wtt-upcoming:wtt-finals-hong-kong-2026",
-      "name": "WTT Finals Hong Kong 2026",
-      "shortName": "WTT Finals",
-      "sport": "TABLE_TENNIS",
-      "ageCategory": "SENIOR",
-      "level": "MAJOR",
-      "officialTierName": "WTT Finals",
-      "location": "Hong Kong",
-      "start": "2026-12-09",
-      "end": "2026-12-13",
-      "entriesPublished": true,
-      "entries": [
-        {"country": "IND", "discipline": "XD", "athletes": ["Manush Shah", "Diya Chitale"], "seed": 4}
-      ],
-      "sources": [
-        {
-          "label": "WTT Finals 2026 (Wikipedia)",
-          "url": "https://en.wikipedia.org/wiki/WTT_Finals_2026",
-          "readOn": "2026-12-07"
-        }
-      ],
-      "notes": "Manush Shah / Diya Chitale qualified for mixed doubles as the 4th-ranked pair in the WTT Series Finals Race. No IND or SGP player is in the men's or women's singles qualification lists."
     }
   ]
 }
