@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-10",
+  "updatedOn": "2026-12-11",
   "sport": "BADMINTON",
   "names": [
     {
@@ -73913,12 +73913,25 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Rounak Chouhan"
               ],
               "opponentCountry": "IND",
-              "scores": [],
+              "scores": [
+                [
+                  26,
+                  24
+                ],
+                [
+                  11,
+                  21
+                ],
+                [
+                  17,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -74057,12 +74070,25 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Eogene Ewe"
               ],
               "opponentCountry": "MAS",
-              "scores": [],
+              "scores": [
+                [
+                  18,
+                  21
+                ],
+                [
+                  21,
+                  19
+                ],
+                [
+                  17,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -74367,11 +74393,35 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Enogat Roy"
               ],
               "opponentCountry": "FRA",
+              "scores": [
+                [
+                  21,
+                  17
+                ],
+                [
+                  19,
+                  21
+                ],
+                [
+                  21,
+                  14
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "QF",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Chico Aura Dwi Wardoyo"
+              ],
+              "opponentCountry": "INA",
               "scores": [],
               "date": null,
               "time": null
@@ -74512,11 +74562,35 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Harry Huang"
               ],
               "opponentCountry": "ENG",
+              "scores": [
+                [
+                  21,
+                  15
+                ],
+                [
+                  7,
+                  21
+                ],
+                [
+                  21,
+                  18
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "QF",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Aidil Sholeh"
+              ],
+              "opponentCountry": "MAS",
               "scores": [],
               "date": null,
               "time": null
@@ -74691,12 +74765,25 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Tushar Suveer"
               ],
               "opponentCountry": "IND",
-              "scores": [],
+              "scores": [
+                [
+                  19,
+                  21
+                ],
+                [
+                  21,
+                  15
+                ],
+                [
+                  18,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -74880,9 +74967,33 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Sathish Karunakaran"
+              ],
+              "opponentCountry": "IND",
+              "scores": [
+                [
+                  21,
+                  19
+                ],
+                [
+                  15,
+                  21
+                ],
+                [
+                  21,
+                  18
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "QF",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Lakshay Sharma"
               ],
               "opponentCountry": "IND",
               "scores": [],
@@ -74921,12 +75032,21 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Vennala Kalagotla"
               ],
               "opponentCountry": "IND",
-              "scores": [],
+              "scores": [
+                [
+                  22,
+                  24
+                ],
+                [
+                  21,
+                  23
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -75052,11 +75172,35 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Pornpicha Choeikeewong"
               ],
               "opponentCountry": "THA",
+              "scores": [
+                [
+                  18,
+                  21
+                ],
+                [
+                  21,
+                  18
+                ],
+                [
+                  21,
+                  19
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "QF",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Tanya Hemanth"
+              ],
+              "opponentCountry": "IND",
               "scores": [],
               "date": null,
               "time": null
@@ -75093,11 +75237,31 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Naishaa Kaur Bhatoye"
               ],
               "opponentCountry": "IND",
+              "scores": [
+                [
+                  21,
+                  13
+                ],
+                [
+                  21,
+                  8
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "QF",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Yataweemin Ketklieng"
+              ],
+              "opponentCountry": "THA",
               "scores": [],
               "date": null,
               "time": null
@@ -75172,12 +75336,21 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Malvika Bansod"
               ],
               "opponentCountry": "IND",
-              "scores": [],
+              "scores": [
+                [
+                  13,
+                  21
+                ],
+                [
+                  8,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -75341,11 +75514,31 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Nurani Ratu Azzahra"
               ],
               "opponentCountry": "UAE",
+              "scores": [
+                [
+                  21,
+                  16
+                ],
+                [
+                  21,
+                  16
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "QF",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Wang Pei-yu (badminton)"
+              ],
+              "opponentCountry": "TPE",
               "scores": [],
               "date": null,
               "time": null
@@ -75382,12 +75575,25 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Tanya Hemanth"
               ],
               "opponentCountry": "IND",
-              "scores": [],
+              "scores": [
+                [
+                  21,
+                  5
+                ],
+                [
+                  9,
+                  21
+                ],
+                [
+                  14,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -75457,9 +75663,33 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Tanvi Patri"
+              ],
+              "opponentCountry": "IND",
+              "scores": [
+                [
+                  5,
+                  21
+                ],
+                [
+                  21,
+                  9
+                ],
+                [
+                  21,
+                  14
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "QF",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Isharani Baruah"
               ],
               "opponentCountry": "IND",
               "scores": [],
@@ -75562,11 +75792,31 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Aakarshi Kashyap"
               ],
               "opponentCountry": "IND",
+              "scores": [
+                [
+                  24,
+                  22
+                ],
+                [
+                  23,
+                  21
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "QF",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Tidapron Kleebyeesun"
+              ],
+              "opponentCountry": "THA",
               "scores": [],
               "date": null,
               "time": null
@@ -75733,13 +75983,26 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Hariharan Amsakarunan",
                 "Arjun M. R."
               ],
               "opponentCountry": "IND",
-              "scores": [],
+              "scores": [
+                [
+                  21,
+                  18
+                ],
+                [
+                  11,
+                  21
+                ],
+                [
+                  10,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -75809,13 +76072,22 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Junaidi Arif",
                 "Muhammad Haikal"
               ],
               "opponentCountry": "MAS",
-              "scores": [],
+              "scores": [
+                [
+                  8,
+                  21
+                ],
+                [
+                  16,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -75853,13 +76125,26 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Chaloempon Charoenkitamorn",
                 "Worrapol Thongsa-nga"
               ],
               "opponentCountry": "THA",
-              "scores": [],
+              "scores": [
+                [
+                  21,
+                  16
+                ],
+                [
+                  13,
+                  21
+                ],
+                [
+                  16,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -75897,12 +76182,37 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Arya Thakore",
                 "Dhruv Thakore"
               ],
               "opponentCountry": "IND",
+              "scores": [
+                [
+                  18,
+                  21
+                ],
+                [
+                  21,
+                  11
+                ],
+                [
+                  21,
+                  10
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "QF",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Bharath Latheesh",
+                "Dev Vishnu"
+              ],
+              "opponentCountry": "UAE",
               "scores": [],
               "date": null,
               "time": null
@@ -75941,12 +76251,37 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Wesley Koh",
                 "Howin Wong"
               ],
               "opponentCountry": "SGP",
+              "scores": [
+                [
+                  21,
+                  23
+                ],
+                [
+                  21,
+                  15
+                ],
+                [
+                  21,
+                  14
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "QF",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Chaloempon Charoenkitamorn",
+                "Worrapol Thongsa-nga"
+              ],
+              "opponentCountry": "THA",
               "scores": [],
               "date": null,
               "time": null
@@ -76021,12 +76356,33 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Sumith Agara Raghavendra",
                 "Aarya T Gowda"
               ],
               "opponentCountry": "IND",
+              "scores": [
+                [
+                  21,
+                  18
+                ],
+                [
+                  21,
+                  16
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "QF",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Lai Po-yu",
+                "Tsai Fu-cheng"
+              ],
+              "opponentCountry": "TPE",
               "scores": [],
               "date": null,
               "time": null
@@ -76097,13 +76453,22 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Sai Pratheek K.",
                 "Ruban Kumar"
               ],
               "opponentCountry": "IND",
-              "scores": [],
+              "scores": [
+                [
+                  18,
+                  21
+                ],
+                [
+                  16,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -76245,13 +76610,26 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Krishna Prasad Garaga",
                 "Pruthvi Roy"
               ],
               "opponentCountry": "IND",
-              "scores": [],
+              "scores": [
+                [
+                  23,
+                  21
+                ],
+                [
+                  15,
+                  21
+                ],
+                [
+                  14,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -76420,12 +76798,33 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Deepak Raj Aditi",
                 "Ponnamma Vriddhi"
               ],
               "opponentCountry": "IND",
+              "scores": [
+                [
+                  21,
+                  19
+                ],
+                [
+                  21,
+                  16
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "QF",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Sian Kelly",
+                "Lizzie Tolman"
+              ],
+              "opponentCountry": "ENG",
               "scores": [],
               "date": null,
               "time": null
@@ -76464,13 +76863,22 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Priya Konjengbam",
                 "Shruti Mishra"
               ],
               "opponentCountry": "IND",
-              "scores": [],
+              "scores": [
+                [
+                  13,
+                  21
+                ],
+                [
+                  14,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -76508,13 +76916,22 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Ashwini Bhat K.",
                 "Shikha Gautam"
               ],
               "opponentCountry": "IND",
-              "scores": [],
+              "scores": [
+                [
+                  19,
+                  21
+                ],
+                [
+                  16,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -76660,13 +77077,22 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Abbygael Harris",
                 "Estelle van Leeuwen"
               ],
               "opponentCountry": "ENG",
-              "scores": [],
+              "scores": [
+                [
+                  15,
+                  21
+                ],
+                [
+                  18,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -76744,13 +77170,22 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Sian Kelly",
                 "Lizzie Tolman"
               ],
               "opponentCountry": "ENG",
-              "scores": [],
+              "scores": [
+                [
+                  19,
+                  21
+                ],
+                [
+                  18,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -76824,12 +77259,33 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Bhavishya Changmai",
                 "Sanusree K S"
               ],
               "opponentCountry": "IND",
+              "scores": [
+                [
+                  21,
+                  13
+                ],
+                [
+                  21,
+                  14
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "QF",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Hathaithip Mijad",
+                "Napapakorn Tungkasatan"
+              ],
+              "opponentCountry": "THA",
               "scores": [],
               "date": null,
               "time": null
@@ -77032,13 +77488,22 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Natan Begga",
                 "Elsa Jacob"
               ],
               "opponentCountry": "FRA",
-              "scores": [],
+              "scores": [
+                [
+                  22,
+                  24
+                ],
+                [
+                  15,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -77244,10 +77709,31 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Thanadol Yunmongkol",
                 "Nattamon Laisuan"
+              ],
+              "opponentCountry": "THA",
+              "scores": [
+                [
+                  21,
+                  17
+                ],
+                [
+                  21,
+                  13
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "QF",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Phuwanat Horbanluekit",
+                "Fungfa Korpthammakit"
               ],
               "opponentCountry": "THA",
               "scores": [],
@@ -77516,12 +78002,33 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Supak Jomkoh",
                 "Jhenicha Sudjaipraparat"
               ],
               "opponentCountry": "THA",
+              "scores": [
+                [
+                  21,
+                  7
+                ],
+                [
+                  21,
+                  18
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "QF",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Ki Dong-ju",
+                "Jeong Na-eun"
+              ],
+              "opponentCountry": "KOR",
               "scores": [],
               "date": null,
               "time": null
@@ -77560,12 +78067,37 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Robin Harper (badminton)",
                 "Yulia Tang"
               ],
               "opponentCountry": "ENG",
+              "scores": [
+                [
+                  16,
+                  21
+                ],
+                [
+                  21,
+                  15
+                ],
+                [
+                  21,
+                  16
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "QF",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Wee Yee Hern",
+                "Vannee Gobi"
+              ],
+              "opponentCountry": "MAS",
               "scores": [],
               "date": null,
               "time": null
@@ -77668,12 +78200,21 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Chico Aura Dwi Wardoyo"
               ],
               "opponentCountry": "INA",
-              "scores": [],
+              "scores": [
+                [
+                  13,
+                  21
+                ],
+                [
+                  12,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -77713,11 +78254,31 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Cheam June Wei"
               ],
               "opponentCountry": "MAS",
+              "scores": [
+                [
+                  21,
+                  11
+                ],
+                [
+                  21,
+                  14
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "QF",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Tushar Suveer"
+              ],
+              "opponentCountry": "IND",
               "scores": [],
               "date": null,
               "time": null
@@ -77754,11 +78315,35 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Bharat Raghav"
               ],
               "opponentCountry": "IND",
+              "scores": [
+                [
+                  24,
+                  26
+                ],
+                [
+                  21,
+                  11
+                ],
+                [
+                  21,
+                  17
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "QF",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Eogene Ewe"
+              ],
+              "opponentCountry": "MAS",
               "scores": [],
               "date": null,
               "time": null
@@ -77799,12 +78384,21 @@
             },
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Aidil Sholeh"
               ],
               "opponentCountry": "MAS",
-              "scores": [],
+              "scores": [
+                [
+                  18,
+                  21
+                ],
+                [
+                  8,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -77821,13 +78415,22 @@
           "matches": [
             {
               "round": "R16",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Tidapron Kleebyeesun",
                 "Nattamon Laisuan"
               ],
               "opponentCountry": "THA",
-              "scores": [],
+              "scores": [
+                [
+                  10,
+                  21
+                ],
+                [
+                  8,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -77838,7 +78441,7 @@
         {
           "label": "2026 Odisha Masters (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/2026_Odisha_Masters",
-          "readOn": "2026-12-10"
+          "readOn": "2026-12-11"
         }
       ]
     },
@@ -77888,13 +78491,37 @@
             },
             {
               "round": "G2",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Anders Antonsen"
               ],
               "opponentCountry": "DEN",
-              "scores": [],
+              "scores": [
+                [
+                  18,
+                  21
+                ],
+                [
+                  21,
+                  19
+                ],
+                [
+                  21,
+                  15
+                ]
+              ],
               "date": "2026-12-10",
+              "time": null
+            },
+            {
+              "round": "G3",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Alex Lanier"
+              ],
+              "opponentCountry": "FRA",
+              "scores": [],
+              "date": "2026-12-11",
               "time": null
             }
           ]
@@ -77929,13 +78556,33 @@
             },
             {
               "round": "G2",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Akane Yamaguchi"
               ],
               "opponentCountry": "JPN",
-              "scores": [],
+              "scores": [
+                [
+                  17,
+                  21
+                ],
+                [
+                  12,
+                  21
+                ]
+              ],
               "date": "2026-12-10",
+              "time": null
+            },
+            {
+              "round": "G3",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Pornpawee Chochuwong"
+              ],
+              "opponentCountry": "THA",
+              "scores": [],
+              "date": "2026-12-11",
               "time": null
             }
           ],
@@ -77946,7 +78593,7 @@
         {
           "label": "2026 BWF World Tour Finals (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/2026_BWF_World_Tour_Finals",
-          "readOn": "2026-12-10"
+          "readOn": "2026-12-11"
         }
       ]
     },
@@ -77977,13 +78624,26 @@
           "matches": [
             {
               "round": "QF",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Wong Chun Ting",
                 "Doo Hoi Kem"
               ],
               "opponentCountry": "HKG",
-              "scores": [],
+              "scores": [
+                [
+                  9,
+                  11
+                ],
+                [
+                  8,
+                  11
+                ],
+                [
+                  6,
+                  11
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -77994,7 +78654,7 @@
         {
           "label": "WTT Finals 2026 (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/WTT_Finals_2026",
-          "readOn": "2026-12-09"
+          "readOn": "2026-12-11"
         }
       ]
     }

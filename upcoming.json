@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-09",
+  "updatedOn": "2026-12-11",
   "sport": "BADMINTON",
   "events": [
     {
@@ -20,10 +20,15 @@
         {
           "label": "Singapore Junior International Series 2026 - Badminton Asia calendar",
           "url": "https://badmintonasia.org/calendar/singapore-junior-international-series-2026/",
-          "readOn": "2026-12-09"
+          "readOn": "2026-12-11"
+        },
+        {
+          "label": "Singapore Junior International Series 2026 - Draw Report (PDF, Badminton Asia)",
+          "url": "https://badmintonasia.org/wp-content/uploads/2026/04/0G.AI-Singapore-Junior-International-Series-2026-Draw-Report.pdf",
+          "readOn": "2026-12-11"
         }
       ],
-      "notes": "Hosted in Singapore, so Singaporean entries are expected, but the Badminton Asia calendar page (rechecked 2026-12-09, event already under way) still shows only administrative details; no player entry list has been published."
+      "notes": "Draw report PDF (dated 1 Dec 2026, before play started) lists U19 MS/WS/MD/WD/XD draws with several IND and SGP entries (for example IND: M. Raffi Smitha, L. Rajesh; SGP: Z. Ng, Koh Yee Xin), plus younger U9-U17 age divisions outside this app's SENIOR/JUNIOR scope. Names are abbreviated (initial + surname) as the draw sheet writes them, not full names, so entries are left unfilled pending a source with full names. The event's live results/entry page is on bwf.tournamentsoftware.com, which this run's network access cannot reach (connect_rejected); badmintonasia.org's own calendar page carries no entry list or scores."
     },
     {
       "id": "bwf-upcoming:malaysia-open-2027",
