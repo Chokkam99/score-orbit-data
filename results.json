@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-11",
+  "updatedOn": "2026-12-12",
   "sport": "BADMINTON",
   "names": [
     {
@@ -73685,7 +73685,7 @@
       "start": "2026-12-08",
       "end": "2026-12-13",
       "status": "IN_PROGRESS",
-      "coverage": "Wikipedia draw page, results through the second completed round so far (round of 32 in men's singles, round of 16 elsewhere). No match dates or times are shown by the source, and draw slots still waiting on a qualifying result (no opponent named yet) are left out.",
+      "coverage": "Wikipedia draw page, results through the quarter-finals (round of 8) across disciplines, with semi-final pairings set where an IND or SGP player advanced. No match dates or times are shown by the source.",
       "entries": [
         {
           "country": "IND",
@@ -74417,12 +74417,25 @@
             },
             {
               "round": "QF",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Chico Aura Dwi Wardoyo"
               ],
               "opponentCountry": "INA",
-              "scores": [],
+              "scores": [
+                [
+                  14,
+                  21
+                ],
+                [
+                  21,
+                  18
+                ],
+                [
+                  17,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -74586,11 +74599,31 @@
             },
             {
               "round": "QF",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Aidil Sholeh"
               ],
               "opponentCountry": "MAS",
+              "scores": [
+                [
+                  21,
+                  15
+                ],
+                [
+                  21,
+                  7
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "SF",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Tushar Suveer"
+              ],
+              "opponentCountry": "IND",
               "scores": [],
               "date": null,
               "time": null
@@ -74991,9 +75024,33 @@
             },
             {
               "round": "QF",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Lakshay Sharma"
+              ],
+              "opponentCountry": "IND",
+              "scores": [
+                [
+                  21,
+                  23
+                ],
+                [
+                  22,
+                  20
+                ],
+                [
+                  21,
+                  17
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "SF",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Pranay Shettigar"
               ],
               "opponentCountry": "IND",
               "scores": [],
@@ -75196,12 +75253,21 @@
             },
             {
               "round": "QF",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Tanya Hemanth"
               ],
               "opponentCountry": "IND",
-              "scores": [],
+              "scores": [
+                [
+                  20,
+                  22
+                ],
+                [
+                  13,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -75257,12 +75323,25 @@
             },
             {
               "round": "QF",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Yataweemin Ketklieng"
               ],
               "opponentCountry": "THA",
-              "scores": [],
+              "scores": [
+                [
+                  16,
+                  21
+                ],
+                [
+                  21,
+                  12
+                ],
+                [
+                  6,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -75534,12 +75613,25 @@
             },
             {
               "round": "QF",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Wang Pei-yu (badminton)"
               ],
               "opponentCountry": "TPE",
-              "scores": [],
+              "scores": [
+                [
+                  21,
+                  19
+                ],
+                [
+                  21,
+                  23
+                ],
+                [
+                  15,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -75687,11 +75779,31 @@
             },
             {
               "round": "QF",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Isharani Baruah"
               ],
               "opponentCountry": "IND",
+              "scores": [
+                [
+                  22,
+                  20
+                ],
+                [
+                  21,
+                  13
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "SF",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Yataweemin Ketklieng"
+              ],
+              "opponentCountry": "THA",
               "scores": [],
               "date": null,
               "time": null
@@ -75812,12 +75924,21 @@
             },
             {
               "round": "QF",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Tidapron Kleebyeesun"
               ],
               "opponentCountry": "THA",
-              "scores": [],
+              "scores": [
+                [
+                  9,
+                  21
+                ],
+                [
+                  13,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -76207,12 +76328,33 @@
             },
             {
               "round": "QF",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Bharath Latheesh",
                 "Dev Vishnu"
               ],
               "opponentCountry": "UAE",
+              "scores": [
+                [
+                  21,
+                  15
+                ],
+                [
+                  21,
+                  15
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "SF",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Lau Yi Sheng",
+                "Lee Yi Bo"
+              ],
+              "opponentCountry": "MAS",
               "scores": [],
               "date": null,
               "time": null
@@ -76276,13 +76418,26 @@
             },
             {
               "round": "QF",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Chaloempon Charoenkitamorn",
                 "Worrapol Thongsa-nga"
               ],
               "opponentCountry": "THA",
-              "scores": [],
+              "scores": [
+                [
+                  21,
+                  14
+                ],
+                [
+                  15,
+                  21
+                ],
+                [
+                  16,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -76377,13 +76532,26 @@
             },
             {
               "round": "QF",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Lai Po-yu",
                 "Tsai Fu-cheng"
               ],
               "opponentCountry": "TPE",
-              "scores": [],
+              "scores": [
+                [
+                  21,
+                  16
+                ],
+                [
+                  17,
+                  21
+                ],
+                [
+                  14,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -76819,12 +76987,33 @@
             },
             {
               "round": "QF",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Sian Kelly",
                 "Lizzie Tolman"
               ],
               "opponentCountry": "ENG",
+              "scores": [
+                [
+                  21,
+                  19
+                ],
+                [
+                  21,
+                  18
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "SF",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Low Zi Yu",
+                "Noraqilah Maisarah"
+              ],
+              "opponentCountry": "MAS",
               "scores": [],
               "date": null,
               "time": null
@@ -77730,12 +77919,37 @@
             },
             {
               "round": "QF",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Phuwanat Horbanluekit",
                 "Fungfa Korpthammakit"
               ],
               "opponentCountry": "THA",
+              "scores": [
+                [
+                  19,
+                  21
+                ],
+                [
+                  21,
+                  18
+                ],
+                [
+                  22,
+                  20
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "SF",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Wee Yee Hern",
+                "Vannee Gobi"
+              ],
+              "opponentCountry": "MAS",
               "scores": [],
               "date": null,
               "time": null
@@ -78023,13 +78237,22 @@
             },
             {
               "round": "QF",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Ki Dong-ju",
                 "Jeong Na-eun"
               ],
               "opponentCountry": "KOR",
-              "scores": [],
+              "scores": [
+                [
+                  15,
+                  21
+                ],
+                [
+                  12,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -78092,13 +78315,22 @@
             },
             {
               "round": "QF",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Wee Yee Hern",
                 "Vannee Gobi"
               ],
               "opponentCountry": "MAS",
-              "scores": [],
+              "scores": [
+                [
+                  19,
+                  21
+                ],
+                [
+                  14,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -78441,7 +78673,7 @@
         {
           "label": "2026 Odisha Masters (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/2026_Odisha_Masters",
-          "readOn": "2026-12-11"
+          "readOn": "2026-12-12"
         }
       ]
     },
@@ -78459,7 +78691,7 @@
       "start": "2026-12-09",
       "end": "2026-12-13",
       "status": "IN_PROGRESS",
-      "coverage": "Wikipedia group-stage page. Group matches from the first match day are complete; the source already marks group standings as settled (advance/eliminated) after one round played in each group of four.",
+      "coverage": "Wikipedia group-stage and knockout page. Group stage finished 11 Dec; the men's and women's singles semi-final pairings are set. No date is shown yet for the semi-finals.",
       "entries": [
         {
           "country": "IND",
@@ -78515,13 +78747,33 @@
             },
             {
               "round": "G3",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Alex Lanier"
               ],
               "opponentCountry": "FRA",
-              "scores": [],
+              "scores": [
+                [
+                  21,
+                  12
+                ],
+                [
+                  21,
+                  13
+                ]
+              ],
               "date": "2026-12-11",
+              "time": null
+            },
+            {
+              "round": "SF",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Anders Antonsen"
+              ],
+              "opponentCountry": "DEN",
+              "scores": [],
+              "date": null,
               "time": null
             }
           ]
@@ -78576,12 +78828,21 @@
             },
             {
               "round": "G3",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Pornpawee Chochuwong"
               ],
               "opponentCountry": "THA",
-              "scores": [],
+              "scores": [
+                [
+                  21,
+                  12
+                ],
+                [
+                  21,
+                  9
+                ]
+              ],
               "date": "2026-12-11",
               "time": null
             }
@@ -78593,7 +78854,7 @@
         {
           "label": "2026 BWF World Tour Finals (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/2026_BWF_World_Tour_Finals",
-          "readOn": "2026-12-11"
+          "readOn": "2026-12-12"
         }
       ]
     },
@@ -78654,7 +78915,7 @@
         {
           "label": "WTT Finals 2026 (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/WTT_Finals_2026",
-          "readOn": "2026-12-11"
+          "readOn": "2026-12-12"
         }
       ]
     }
