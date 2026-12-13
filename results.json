@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-12",
+  "updatedOn": "2026-12-13",
   "sport": "BADMINTON",
   "names": [
     {
@@ -73685,7 +73685,7 @@
       "start": "2026-12-08",
       "end": "2026-12-13",
       "status": "IN_PROGRESS",
-      "coverage": "Wikipedia draw page, results through the quarter-finals (round of 8) across disciplines, with semi-final pairings set where an IND or SGP player advanced. No match dates or times are shown by the source.",
+      "coverage": "Wikipedia draw page, results through the semi-finals across disciplines. Pranay Shettigar (men's singles) is the lone IND/SGP finalist, playing Eogene Ewe (MAS) in the final; no date or time is shown by the source for the final.",
       "entries": [
         {
           "country": "IND",
@@ -74619,11 +74619,35 @@
             },
             {
               "round": "SF",
-              "outcome": "SCHEDULED",
+              "outcome": "WIN",
               "opponent": [
                 "Tushar Suveer"
               ],
               "opponentCountry": "IND",
+              "scores": [
+                [
+                  21,
+                  19
+                ],
+                [
+                  9,
+                  21
+                ],
+                [
+                  21,
+                  12
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "F",
+              "outcome": "SCHEDULED",
+              "opponent": [
+                "Eogene Ewe"
+              ],
+              "opponentCountry": "MAS",
               "scores": [],
               "date": null,
               "time": null
@@ -75048,12 +75072,25 @@
             },
             {
               "round": "SF",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Pranay Shettigar"
               ],
               "opponentCountry": "IND",
-              "scores": [],
+              "scores": [
+                [
+                  19,
+                  21
+                ],
+                [
+                  21,
+                  9
+                ],
+                [
+                  12,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -75799,12 +75836,21 @@
             },
             {
               "round": "SF",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Yataweemin Ketklieng"
               ],
               "opponentCountry": "THA",
-              "scores": [],
+              "scores": [
+                [
+                  5,
+                  21
+                ],
+                [
+                  18,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -76349,13 +76395,22 @@
             },
             {
               "round": "SF",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Lau Yi Sheng",
                 "Lee Yi Bo"
               ],
               "opponentCountry": "MAS",
-              "scores": [],
+              "scores": [
+                [
+                  18,
+                  21
+                ],
+                [
+                  21,
+                  23
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -77008,13 +77063,22 @@
             },
             {
               "round": "SF",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Low Zi Yu",
                 "Noraqilah Maisarah"
               ],
               "opponentCountry": "MAS",
-              "scores": [],
+              "scores": [
+                [
+                  12,
+                  21
+                ],
+                [
+                  11,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -77944,13 +78008,26 @@
             },
             {
               "round": "SF",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Wee Yee Hern",
                 "Vannee Gobi"
               ],
               "opponentCountry": "MAS",
-              "scores": [],
+              "scores": [
+                [
+                  18,
+                  21
+                ],
+                [
+                  21,
+                  16
+                ],
+                [
+                  11,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -78673,7 +78750,7 @@
         {
           "label": "2026 Odisha Masters (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/2026_Odisha_Masters",
-          "readOn": "2026-12-12"
+          "readOn": "2026-12-13"
         }
       ]
     },
@@ -78691,7 +78768,7 @@
       "start": "2026-12-09",
       "end": "2026-12-13",
       "status": "IN_PROGRESS",
-      "coverage": "Wikipedia group-stage and knockout page. Group stage finished 11 Dec; the men's and women's singles semi-final pairings are set. No date is shown yet for the semi-finals.",
+      "coverage": "Wikipedia group-stage and knockout page. Lakshya Sen finished top of his group and lost the semi-final to Anders Antonsen. P. V. Sindhu finished third in her group and is eliminated. No IND player reached the final.",
       "entries": [
         {
           "country": "IND",
@@ -78767,12 +78844,21 @@
             },
             {
               "round": "SF",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Anders Antonsen"
               ],
               "opponentCountry": "DEN",
-              "scores": [],
+              "scores": [
+                [
+                  11,
+                  21
+                ],
+                [
+                  12,
+                  21
+                ]
+              ],
               "date": null,
               "time": null
             }
@@ -78854,7 +78940,7 @@
         {
           "label": "2026 BWF World Tour Finals (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/2026_BWF_World_Tour_Finals",
-          "readOn": "2026-12-12"
+          "readOn": "2026-12-13"
         }
       ]
     },
@@ -78915,7 +79001,7 @@
         {
           "label": "WTT Finals 2026 (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/WTT_Finals_2026",
-          "readOn": "2026-12-12"
+          "readOn": "2026-12-13"
         }
       ]
     }
