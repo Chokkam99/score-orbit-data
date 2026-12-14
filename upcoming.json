@@ -1,35 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-11",
+  "updatedOn": "2026-12-14",
   "sport": "BADMINTON",
   "events": [
-    {
-      "id": "bwf-upcoming:singapore-junior-international-series-2026",
-      "name": "Singapore Junior International Series 2026",
-      "shortName": "Singapore Junior Intl Series",
-      "sport": "BADMINTON",
-      "ageCategory": "JUNIOR",
-      "level": "DEVELOPMENT",
-      "officialTierName": "BWF Junior International Series",
-      "location": "Singapore",
-      "start": "2026-12-07",
-      "end": "2026-12-13",
-      "entriesPublished": false,
-      "entries": [],
-      "sources": [
-        {
-          "label": "Singapore Junior International Series 2026 - Badminton Asia calendar",
-          "url": "https://badmintonasia.org/calendar/singapore-junior-international-series-2026/",
-          "readOn": "2026-12-11"
-        },
-        {
-          "label": "Singapore Junior International Series 2026 - Draw Report (PDF, Badminton Asia)",
-          "url": "https://badmintonasia.org/wp-content/uploads/2026/04/0G.AI-Singapore-Junior-International-Series-2026-Draw-Report.pdf",
-          "readOn": "2026-12-11"
-        }
-      ],
-      "notes": "Draw report PDF (dated 1 Dec 2026, before play started) lists U19 MS/WS/MD/WD/XD draws with several IND and SGP entries (for example IND: M. Raffi Smitha, L. Rajesh; SGP: Z. Ng, Koh Yee Xin), plus younger U9-U17 age divisions outside this app's SENIOR/JUNIOR scope. Names are abbreviated (initial + surname) as the draw sheet writes them, not full names, so entries are left unfilled pending a source with full names. The event's live results/entry page is on bwf.tournamentsoftware.com, which this run's network access cannot reach (connect_rejected); badmintonasia.org's own calendar page carries no entry list or scores."
-    },
     {
       "id": "bwf-upcoming:malaysia-open-2027",
       "name": "Malaysia Open 2027",
@@ -297,6 +270,138 @@
         }
       ],
       "notes": "No entry list published yet; the 2027 All England Open's own Wikipedia page does not exist yet."
+    },
+    {
+      "id": "wtt-upcoming:wtt-champions-shanghai-2027",
+      "name": "WTT Champions Shanghai 2027",
+      "shortName": "WTT Champions Shanghai",
+      "sport": "TABLE_TENNIS",
+      "ageCategory": "SENIOR",
+      "level": "TOUR",
+      "officialTierName": "WTT Champions",
+      "location": "Shanghai, China",
+      "start": "2027-01-19",
+      "end": "2027-01-24",
+      "entriesPublished": false,
+      "entries": [],
+      "sources": [
+        {
+          "label": "2027 WTT Series (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/2027_WTT_Series",
+          "readOn": "2026-12-14"
+        }
+      ],
+      "notes": "Draw/entry list not yet published; the event's own Wikipedia page does not exist yet."
+    },
+    {
+      "id": "wtt-upcoming:wtt-contender-lille-2027",
+      "name": "WTT Contender Lille 2027",
+      "shortName": "WTT Contender Lille",
+      "sport": "TABLE_TENNIS",
+      "ageCategory": "SENIOR",
+      "level": "TOUR",
+      "officialTierName": "WTT Contender",
+      "location": "Lille, France",
+      "start": "2027-02-02",
+      "end": "2027-02-07",
+      "entriesPublished": false,
+      "entries": [],
+      "sources": [
+        {
+          "label": "2027 WTT Series (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/2027_WTT_Series",
+          "readOn": "2026-12-14"
+        }
+      ],
+      "notes": "Draw/entry list not yet published; the event's own Wikipedia page does not exist yet."
+    },
+    {
+      "id": "wtt-upcoming:wtt-contender-india-2027",
+      "name": "WTT Contender India 2027",
+      "shortName": "WTT Contender India",
+      "sport": "TABLE_TENNIS",
+      "ageCategory": "SENIOR",
+      "level": "TOUR",
+      "officialTierName": "WTT Contender",
+      "location": "India",
+      "start": "2027-02-09",
+      "end": "2027-02-14",
+      "entriesPublished": false,
+      "entries": [],
+      "sources": [
+        {
+          "label": "2027 WTT Series (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/2027_WTT_Series",
+          "readOn": "2026-12-14"
+        }
+      ],
+      "notes": "Host city/venue not yet announced (listed as TBC); draw/entry list not yet published, and the event has no own Wikipedia page yet."
+    },
+    {
+      "id": "wtt-upcoming:singapore-smash-2027",
+      "name": "Singapore Smash 2027",
+      "shortName": "Singapore Smash",
+      "sport": "TABLE_TENNIS",
+      "ageCategory": "SENIOR",
+      "level": "MAJOR",
+      "officialTierName": "WTT Grand Smash",
+      "location": "Singapore",
+      "start": "2027-02-18",
+      "end": "2027-02-28",
+      "entriesPublished": false,
+      "entries": [],
+      "sources": [
+        {
+          "label": "2027 WTT Series (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/2027_WTT_Series",
+          "readOn": "2026-12-14"
+        }
+      ],
+      "notes": "Draw/entry list not yet published; the event's own Wikipedia page does not exist yet. Venue: The Kallang."
+    },
+    {
+      "id": "wtt-upcoming:wtt-contender-taiyuan-2027",
+      "name": "WTT Contender Taiyuan 2027",
+      "shortName": "WTT Contender Taiyuan",
+      "sport": "TABLE_TENNIS",
+      "ageCategory": "SENIOR",
+      "level": "TOUR",
+      "officialTierName": "WTT Contender",
+      "location": "Taiyuan, China",
+      "start": "2027-03-02",
+      "end": "2027-03-07",
+      "entriesPublished": false,
+      "entries": [],
+      "sources": [
+        {
+          "label": "2027 WTT Series (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/2027_WTT_Series",
+          "readOn": "2026-12-14"
+        }
+      ],
+      "notes": "Draw/entry list not yet published; the event's own Wikipedia page does not exist yet."
+    },
+    {
+      "id": "wtt-upcoming:wtt-champions-chongqing-2027",
+      "name": "WTT Champions Chongqing 2027",
+      "shortName": "WTT Champions Chongqing",
+      "sport": "TABLE_TENNIS",
+      "ageCategory": "SENIOR",
+      "level": "TOUR",
+      "officialTierName": "WTT Champions",
+      "location": "Chongqing, China",
+      "start": "2027-03-09",
+      "end": "2027-03-14",
+      "entriesPublished": false,
+      "entries": [],
+      "sources": [
+        {
+          "label": "2027 WTT Series (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/2027_WTT_Series",
+          "readOn": "2026-12-14"
+        }
+      ],
+      "notes": "Draw/entry list not yet published; the event's own Wikipedia page does not exist yet."
     }
   ]
 }

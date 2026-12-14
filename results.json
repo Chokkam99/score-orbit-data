@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-13",
+  "updatedOn": "2026-12-14",
   "sport": "BADMINTON",
   "names": [
     {
@@ -73684,8 +73684,8 @@
       "timeZone": "Asia/Kolkata",
       "start": "2026-12-08",
       "end": "2026-12-13",
-      "status": "IN_PROGRESS",
-      "coverage": "Wikipedia draw page, results through the semi-finals across disciplines. Pranay Shettigar (men's singles) is the lone IND/SGP finalist, playing Eogene Ewe (MAS) in the final; no date or time is shown by the source for the final.",
+      "status": "FINISHED",
+      "coverage": "Wikipedia draw page, full results across all disciplines through the final. Pranay Shettigar (men's singles) was the lone IND/SGP finalist and runner-up, losing to Eogene Ewe (MAS).",
       "entries": [
         {
           "country": "IND",
@@ -74643,13 +74643,26 @@
             },
             {
               "round": "F",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Eogene Ewe"
               ],
               "opponentCountry": "MAS",
-              "scores": [],
-              "date": null,
+              "scores": [
+                [
+                  21,
+                  16
+                ],
+                [
+                  8,
+                  21
+                ],
+                [
+                  19,
+                  21
+                ]
+              ],
+              "date": "2026-12-13",
               "time": null
             }
           ]
@@ -77533,14 +77546,23 @@
             },
             {
               "round": "QF",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Hathaithip Mijad",
                 "Napapakorn Tungkasatan"
               ],
               "opponentCountry": "THA",
-              "scores": [],
-              "date": null,
+              "scores": [
+                [
+                  18,
+                  21
+                ],
+                [
+                  7,
+                  21
+                ]
+              ],
+              "date": "2026-12-13",
               "time": null
             }
           ]
@@ -78583,13 +78605,26 @@
             },
             {
               "round": "QF",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Tushar Suveer"
               ],
               "opponentCountry": "IND",
-              "scores": [],
-              "date": null,
+              "scores": [
+                [
+                  23,
+                  21
+                ],
+                [
+                  20,
+                  22
+                ],
+                [
+                  17,
+                  21
+                ]
+              ],
+              "date": "2026-12-13",
               "time": null
             }
           ]
@@ -78648,13 +78683,26 @@
             },
             {
               "round": "QF",
-              "outcome": "SCHEDULED",
+              "outcome": "LOSS",
               "opponent": [
                 "Eogene Ewe"
               ],
               "opponentCountry": "MAS",
-              "scores": [],
-              "date": null,
+              "scores": [
+                [
+                  17,
+                  21
+                ],
+                [
+                  21,
+                  17
+                ],
+                [
+                  19,
+                  21
+                ]
+              ],
+              "date": "2026-12-13",
               "time": null
             }
           ]
@@ -78750,7 +78798,7 @@
         {
           "label": "2026 Odisha Masters (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/2026_Odisha_Masters",
-          "readOn": "2026-12-13"
+          "readOn": "2026-12-14"
         }
       ]
     },
@@ -78767,8 +78815,8 @@
       "timeZone": "Asia/Shanghai",
       "start": "2026-12-09",
       "end": "2026-12-13",
-      "status": "IN_PROGRESS",
-      "coverage": "Wikipedia group-stage and knockout page. Lakshya Sen finished top of his group and lost the semi-final to Anders Antonsen. P. V. Sindhu finished third in her group and is eliminated. No IND player reached the final.",
+      "status": "FINISHED",
+      "coverage": "Wikipedia event page, full results. Lakshya Sen topped his group 3-0 before losing in the semi-finals to Anders Antonsen (champion); P. V. Sindhu was eliminated in the group stage.",
       "entries": [
         {
           "country": "IND",
@@ -78940,7 +78988,7 @@
         {
           "label": "2026 BWF World Tour Finals (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/2026_BWF_World_Tour_Finals",
-          "readOn": "2026-12-13"
+          "readOn": "2026-12-14"
         }
       ]
     },
@@ -78957,8 +79005,8 @@
       "timeZone": "Asia/Hong_Kong",
       "start": "2026-12-09",
       "end": "2026-12-13",
-      "status": "IN_PROGRESS",
-      "coverage": "Wikipedia draw page. The mixed doubles quarter-final draw is set, but the page does not give a date or time for individual matches. No IND or SGP player is in the men's or women's singles draws.",
+      "status": "FINISHED",
+      "coverage": "Wikipedia event page. Manush Shah/Diya Chitale (mixed doubles) were the only IND/SGP entry, losing in the quarter-finals to Wong Chun Ting/Doo Hoi Kem (HKG).",
       "entries": [
         {
           "country": "IND",
@@ -79001,7 +79049,7 @@
         {
           "label": "WTT Finals 2026 (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/WTT_Finals_2026",
-          "readOn": "2026-12-13"
+          "readOn": "2026-12-14"
         }
       ]
     }
