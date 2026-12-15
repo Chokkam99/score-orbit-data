@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-14",
+  "updatedOn": "2026-12-15",
   "sport": "BADMINTON",
   "names": [
     {
@@ -79050,6 +79050,73 @@
           "label": "WTT Finals 2026 (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/WTT_Finals_2026",
           "readOn": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "wtt-results:world-youth-championships-2026-team-event",
+      "name": "2026 ITTF World Youth Championships - Team Event",
+      "shortName": "World Youth Championships Team Event",
+      "sport": "TABLE_TENNIS",
+      "ageCategory": "JUNIOR",
+      "level": null,
+      "officialTierName": "ITTF World Youth Championships",
+      "location": "Istanbul, Turkey",
+      "medals": true,
+      "timeZone": "Europe/Istanbul",
+      "start": "2026-11-21",
+      "end": "2026-11-28",
+      "status": "FINISHED",
+      "coverage": "India's under-19 boys' team result in the team event: quarter-final and semi-final only, from a news report; the group stage and individual rubber scores are not covered by an allowed source. No Singapore entry, and no other Indian medal at this event.",
+      "sources": [
+        {
+          "label": "2026 ITTF World Youth Championships (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/2026_ITTF_World_Youth_Championships",
+          "readOn": "2026-12-15"
+        },
+        {
+          "label": "ITTF World Youth C'ships: Indian U-19 boys' team win bronze (The Bridge)",
+          "url": "https://thebridge.in/table-tennis/indian-u19-boys-team-bronze-ittf-world-youth-cships-58469",
+          "readOn": "2026-12-15"
+        }
+      ],
+      "notes": "Backfill. India's under-19 boys beat hosts Turkey 3-0 in the quarter-final, then lost 0-3 to Chinese Taipei in the semi-final; both losing semifinalists are awarded bronze, so there is no third-place tie. Individual rubber scores and dates are not given by the available source. The Wikipedia page lists only medallists, with no bracket.",
+      "entries": [
+        {
+          "country": "IND",
+          "discipline": "MT",
+          "athletes": [],
+          "seed": null,
+          "matches": [
+            {
+              "round": "QF",
+              "outcome": "WIN",
+              "opponent": [],
+              "opponentCountry": "TUR",
+              "scores": [
+                [
+                  3,
+                  0
+                ]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "SF",
+              "outcome": "LOSS",
+              "opponent": [],
+              "opponentCountry": "TPE",
+              "scores": [
+                [
+                  0,
+                  3
+                ]
+              ],
+              "date": null,
+              "time": null
+            }
+          ]
         }
       ]
     }
