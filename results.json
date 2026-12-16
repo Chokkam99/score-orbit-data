@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-15",
+  "updatedOn": "2026-12-16",
   "sport": "BADMINTON",
   "names": [
     {
@@ -416,6 +416,22 @@
       "name": "Bhavishya Changmai",
       "aliases": [
         "B. CHANGMAI"
+      ]
+    },
+    {
+      "sport": "BADMINTON",
+      "country": "THA",
+      "name": "Passa-Orn Phannachet",
+      "aliases": [
+        "Passaorn Phannachet"
+      ]
+    },
+    {
+      "sport": "TABLE_TENNIS",
+      "country": "KOR",
+      "name": "Kim Na-yeong",
+      "aliases": [
+        "Kim Nayeong"
       ]
     }
   ],
@@ -79114,6 +79130,107 @@
                 ]
               ],
               "date": null,
+              "time": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wtt-results:wtt-champions-doha-2026",
+      "name": "WTT Champions Doha 2026",
+      "shortName": "WTT Champions Doha",
+      "sport": "TABLE_TENNIS",
+      "ageCategory": "SENIOR",
+      "level": "TOUR",
+      "officialTierName": "WTT Champions",
+      "location": "Doha, Qatar",
+      "medals": false,
+      "timeZone": "Asia/Qatar",
+      "start": "2026-01-07",
+      "end": "2026-01-11",
+      "status": "FINISHED",
+      "coverage": "India men's singles main-draw matches, from news coverage (no Wikipedia page for this event)",
+      "sources": [
+        {
+          "label": "WTT Champions Doha: Manav Thakkar knocks out world No. 17 (The Bridge)",
+          "url": "https://thebridge.in/table-tennis/wtt-champions-doha-manav-thakkar-knocks-out-world-no-17-55640",
+          "readOn": "2026-12-16"
+        },
+        {
+          "label": "WTT Champions Doha: Manav Thakkar exits in Round of 16 (The Bridge)",
+          "url": "https://thebridge.in/table-tennis/wtt-champions-doha-manav-thakkar-exit-round-16-55648",
+          "readOn": "2026-12-16"
+        }
+      ],
+      "notes": "No Wikipedia page exists for this event, so results come from The Bridge's match reports. Manav Thakkar was a late replacement for an injured Jonathan Groth, so his seed is unknown and left null. No other Indian or Singaporean player is named in any source found for this event's draws.",
+      "entries": [
+        {
+          "country": "IND",
+          "discipline": "MS",
+          "athletes": [
+            "Manav Thakkar"
+          ],
+          "seed": null,
+          "matches": [
+            {
+              "round": "R32",
+              "outcome": "WIN",
+              "opponent": [
+                "Simon Gauzy"
+              ],
+              "opponentCountry": "FRA",
+              "scores": [
+                [
+                  11,
+                  8
+                ],
+                [
+                  7,
+                  11
+                ],
+                [
+                  9,
+                  11
+                ],
+                [
+                  11,
+                  7
+                ],
+                [
+                  11,
+                  8
+                ]
+              ],
+              "date": "2026-01-08",
+              "time": null
+            },
+            {
+              "round": "R16",
+              "outcome": "LOSS",
+              "opponent": [
+                "Truls Moregard"
+              ],
+              "opponentCountry": "SWE",
+              "scores": [
+                [
+                  4,
+                  11
+                ],
+                [
+                  11,
+                  9
+                ],
+                [
+                  8,
+                  11
+                ],
+                [
+                  12,
+                  14
+                ]
+              ],
+              "date": "2026-01-09",
               "time": null
             }
           ]
