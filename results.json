@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-16",
+  "updatedOn": "2026-12-17",
   "sport": "BADMINTON",
   "names": [
     {
@@ -79231,6 +79231,114 @@
                 ]
               ],
               "date": "2026-01-09",
+              "time": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wtt-results:muscat-contender-2026",
+      "name": "WTT Contender Muscat 2026",
+      "shortName": "Muscat Contender",
+      "sport": "TABLE_TENNIS",
+      "ageCategory": "SENIOR",
+      "level": "TOUR",
+      "officialTierName": "WTT Contender",
+      "location": "Muscat, Oman",
+      "medals": false,
+      "timeZone": "Asia/Muscat",
+      "start": "2026-01-19",
+      "end": "2026-01-24",
+      "status": "FINISHED",
+      "coverage": "Mixed doubles champions (Manush Shah / Diya Chitale), from The Bridge's match reports (no Wikipedia page for this event).",
+      "sources": [
+        {
+          "label": "WTT Contender Muscat: Manush Shah-Diya Chitale reach mixed doubles final (The Bridge)",
+          "url": "https://thebridge.in/table-tennis/wtt-contender-muscat-manush-diya-mixed-doubles-final-55764",
+          "readOn": "2026-12-17"
+        },
+        {
+          "label": "WTT Contender Muscat: Manush Shah-Diya Chitale crowned champions (The Bridge)",
+          "url": "https://thebridge.in/table-tennis/wtt-contender-muscat-manush-diya-champions-55770",
+          "readOn": "2026-12-17"
+        }
+      ],
+      "notes": "Backfill. Other Indian results mentioned in the same sources (men's doubles and women's doubles semi-final losses, men's and women's singles) lack opponent countries or game scores and are not recorded. No Singaporean players appear in any source found for this event.",
+      "entries": [
+        {
+          "country": "IND",
+          "discipline": "XD",
+          "athletes": [
+            "Manush Shah",
+            "Diya Chitale"
+          ],
+          "seed": null,
+          "matches": [
+            {
+              "round": "SF",
+              "outcome": "WIN",
+              "opponent": [
+                "Thibault Poret",
+                "Charlotte Lutz"
+              ],
+              "opponentCountry": "FRA",
+              "scores": [
+                [
+                  10,
+                  12
+                ],
+                [
+                  8,
+                  11
+                ],
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  8
+                ]
+              ],
+              "date": "2026-01-22",
+              "time": null
+            },
+            {
+              "round": "F",
+              "outcome": "WIN",
+              "opponent": [
+                "Huang Youzheng",
+                "Shi Xunyao"
+              ],
+              "opponentCountry": "CHN",
+              "scores": [
+                [
+                  11,
+                  5
+                ],
+                [
+                  5,
+                  11
+                ],
+                [
+                  11,
+                  5
+                ],
+                [
+                  5,
+                  11
+                ],
+                [
+                  13,
+                  11
+                ]
+              ],
+              "date": "2026-01-23",
               "time": null
             }
           ]
