@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-18",
+  "updatedOn": "2026-12-19",
   "sport": "BADMINTON",
   "names": [
     {
@@ -59383,7 +59383,7 @@
       "start": "2026-10-19",
       "end": "2026-10-25",
       "status": "FINISHED",
-      "coverage": "Men's singles, women's singles, men's doubles and mixed doubles main draws with every Indian and Singaporean entry and match shown. Qualification playoff matches for 2027 World Championship continental spots, played after a Round of 16 or Round of 32 loss, are not captured (no round code in this data represents them). Women's doubles and the men's/women's team events were not checked due to the page budget; the team events' medal table shows no Indian or Singaporean medal, but non-medalling team participation was not verified.",
+      "coverage": "Men's singles, women's singles, men's doubles, women's doubles and mixed doubles main draws with every Indian and Singaporean entry and match shown. Qualification playoff matches for 2027 World Championship continental spots, played after a Round of 16 or Round of 32 loss, are not captured (no round code in this data represents them). The men's/women's team events were not checked due to the page budget; the team events' medal table shows no Indian or Singaporean medal, but non-medalling team participation was not verified.",
       "sources": [
         {
           "label": "2026 Asian Table Tennis Championships (Wikipedia)",
@@ -59409,9 +59409,14 @@
           "label": "2026 Asian Table Tennis Championships - Women's singles (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/2026_Asian_Table_Tennis_Championships_%E2%80%93_Women%27s_singles",
           "readOn": "2026-10-28"
+        },
+        {
+          "label": "2026 Asian Table Tennis Championships - Women's doubles (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/2026_Asian_Table_Tennis_Championships_%E2%80%93_Women%27s_doubles",
+          "readOn": "2026-12-19"
         }
       ],
-      "notes": "Backfill. Match dates/times are not shown per round in the source and are left null. Chua Josh's (SGP, men's singles) Round of 64 win is not recorded: the Wikipedia draw template's game 3 and game 4 point totals for that match are internally inconsistent (the side marked as winning each game has the lower of the two listed scores), so the exact result could not be verified; his subsequent Round of 32 loss to Wong Chun Ting is shown cleanly and is recorded. Several Round of 16/32 losers played extra qualification playoff matches for continental World Championship quota spots; these are not recorded since no round code in this schema represents them, and recording them would also conflict with the knockout-loss-ends-the-run check.",
+      "notes": "Backfill. Match dates/times are not shown per round in the source and are left null. Chua Josh's (SGP, men's singles) Round of 64 win is not recorded: the Wikipedia draw template's game 3 and game 4 point totals for that match are internally inconsistent (the side marked as winning each game has the lower of the two listed scores), so the exact result could not be verified; his subsequent Round of 32 loss to Wong Chun Ting is shown cleanly and is recorded. Several Round of 16/32 losers played extra qualification playoff matches for continental World Championship quota spots; these are not recorded since no round code in this schema represents them, and recording them would also conflict with the knockout-loss-ends-the-run check. Lai Chloe/Tan Zhao Yun (SGP women's doubles) lost their Round of 16 match to Miwa Harimoto/Hina Hayata; their later qualification playoff and 13th-16th placement bracket matches are not recorded for the same reason, and the placement bracket's 13th-14th final had no score posted on the page as of the read date.",
       "entries": [
         {
           "country": "IND",
@@ -61255,6 +61260,171 @@
                   10,
                   12
                 ]
+              ],
+              "date": null,
+              "time": null
+            }
+          ]
+        },
+        {
+          "country": "IND",
+          "discipline": "WD",
+          "athletes": [
+            "Yashaswini Ghorpade",
+            "Swastika Ghosh"
+          ],
+          "seed": 6,
+          "matches": [
+            {
+              "round": "R32",
+              "outcome": "WIN",
+              "opponent": [
+                "Komang Sudarnita",
+                "Alisya Maliqa"
+              ],
+              "opponentCountry": "INA",
+              "scores": [
+                [9, 11],
+                [11, 4],
+                [10, 12],
+                [11, 7],
+                [11, 5]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "R16",
+              "outcome": "WIN",
+              "opponent": [
+                "Lee Zion",
+                "Yoo Siwoo"
+              ],
+              "opponentCountry": "KOR",
+              "scores": [
+                [11, 9],
+                [11, 8],
+                [11, 9]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "QF",
+              "outcome": "LOSS",
+              "opponent": [
+                "Miwa Harimoto",
+                "Hina Hayata"
+              ],
+              "opponentCountry": "JPN",
+              "scores": [
+                [5, 11],
+                [5, 11],
+                [3, 11]
+              ],
+              "date": null,
+              "time": null
+            }
+          ]
+        },
+        {
+          "country": "SGP",
+          "discipline": "WD",
+          "athletes": [
+            "Loy Ming Ying",
+            "Ser Lin Qian"
+          ],
+          "seed": 8,
+          "matches": [
+            {
+              "round": "R32",
+              "outcome": "WIN",
+              "opponent": [
+                "Almaira Nebuchadnezzar",
+                "Siti Aminah"
+              ],
+              "opponentCountry": "INA",
+              "scores": [
+                [11, 2],
+                [9, 11],
+                [11, 6],
+                [11, 9]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "R16",
+              "outcome": "WIN",
+              "opponent": [
+                "Chen Szu-yu",
+                "Wu Ying-syuan"
+              ],
+              "opponentCountry": "TPE",
+              "scores": [
+                [11, 6],
+                [14, 12],
+                [4, 11],
+                [11, 9]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "QF",
+              "outcome": "LOSS",
+              "opponent": [
+                "Satsuki Odo",
+                "Miyu Nagasaki"
+              ],
+              "opponentCountry": "JPN",
+              "scores": [
+                [14, 16],
+                [7, 11],
+                [9, 11]
+              ],
+              "date": null,
+              "time": null
+            }
+          ]
+        },
+        {
+          "country": "SGP",
+          "discipline": "WD",
+          "athletes": [
+            "Chloe Lai",
+            "Tan Zhao Yun"
+          ],
+          "seed": 14,
+          "matches": [
+            {
+              "round": "R32",
+              "outcome": "WIN",
+              "opponent": [
+                "Azizova N.",
+                "Ismailova D."
+              ],
+              "opponentCountry": "TJK",
+              "scores": [
+                [11, 2],
+                [11, 8],
+                [11, 5]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "R16",
+              "outcome": "LOSS",
+              "opponent": [
+                "Miwa Harimoto",
+                "Hina Hayata"
+              ],
+              "opponentCountry": "JPN",
+              "scores": [
+                [4, 11],
+                [4, 11],
+                [5, 11]
               ],
               "date": null,
               "time": null
