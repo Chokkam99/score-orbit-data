@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-15",
+  "updatedOn": "2026-12-21",
   "sport": "BADMINTON",
   "events": [
     {
@@ -270,6 +270,50 @@
         }
       ],
       "notes": "No entry list published yet; the 2027 All England Open's own Wikipedia page does not exist yet."
+    },
+    {
+      "id": "bwf-upcoming:swiss-open-2027",
+      "name": "Swiss Open 2027",
+      "shortName": "Swiss Open",
+      "sport": "BADMINTON",
+      "ageCategory": "SENIOR",
+      "level": "TOUR",
+      "officialTierName": "HSBC BWF World Tour Super 300",
+      "location": "Basel, Switzerland",
+      "start": "2027-03-16",
+      "end": "2027-03-21",
+      "entriesPublished": false,
+      "entries": [],
+      "sources": [
+        {
+          "label": "2027 BWF World Tour (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/2027_BWF_World_Tour",
+          "readOn": "2026-12-21"
+        }
+      ],
+      "notes": "Draw/entry list not yet published on the tour calendar page."
+    },
+    {
+      "id": "bwf-upcoming:orleans-masters-2027",
+      "name": "Orléans Masters 2027",
+      "shortName": "Orléans Masters",
+      "sport": "BADMINTON",
+      "ageCategory": "SENIOR",
+      "level": "TOUR",
+      "officialTierName": "HSBC BWF World Tour Super 300",
+      "location": "Orléans, France",
+      "start": "2027-03-23",
+      "end": "2027-03-28",
+      "entriesPublished": false,
+      "entries": [],
+      "sources": [
+        {
+          "label": "2027 BWF World Tour (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/2027_BWF_World_Tour",
+          "readOn": "2026-12-21"
+        }
+      ],
+      "notes": "Draw/entry list not yet published on the tour calendar page."
     },
     {
       "id": "wtt-upcoming:wtt-champions-shanghai-2027",
