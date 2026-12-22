@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-21",
+  "updatedOn": "2026-12-22",
   "sport": "BADMINTON",
   "names": [
     {
@@ -79509,6 +79509,83 @@
                 ]
               ],
               "date": "2026-01-23",
+              "time": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wtt-results:wtt-champions-chongqing-2026",
+      "name": "WTT Champions Chongqing 2026",
+      "shortName": "Chongqing Champions",
+      "sport": "TABLE_TENNIS",
+      "ageCategory": "SENIOR",
+      "level": "TOUR",
+      "officialTierName": "WTT Champions",
+      "location": "Chongqing, China",
+      "medals": false,
+      "timeZone": "Asia/Shanghai",
+      "start": "2026-03-10",
+      "end": "2026-03-15",
+      "status": "FINISHED",
+      "coverage": "India main-draw matches only, from a news report; the full bracket was not available on an allowed source.",
+      "sources": [
+        {
+          "label": "The Bridge: WTT Champions Chongqing - Indian campaign ends as Manav, Sreeja exit",
+          "url": "https://thebridge.in/table-tennis/wtt-champions-chongqing-india-campaign-end-manav-sreeja-out-56121",
+          "readOn": "2026-12-22"
+        }
+      ],
+      "notes": "Backfill. Singles only, 32-player draw (R32/R16/QF/SF/F). Exact match dates and times are not stated in the source and are left null. A Singapore entry (Zeng Jian, WS) was also reported reaching R32, per a player-profile site not in ALLOWED_SOURCE_HOSTS; omitted pending a usable source.",
+      "entries": [
+        {
+          "country": "IND",
+          "discipline": "MS",
+          "athletes": [
+            "Manav Thakkar"
+          ],
+          "seed": null,
+          "matches": [
+            {
+              "round": "R32",
+              "outcome": "LOSS",
+              "opponent": [
+                "Dang Qiu"
+              ],
+              "opponentCountry": "GER",
+              "scores": [
+                [6, 11],
+                [7, 11],
+                [6, 11]
+              ],
+              "date": null,
+              "time": null
+            }
+          ]
+        },
+        {
+          "country": "IND",
+          "discipline": "WS",
+          "athletes": [
+            "Sreeja Akula"
+          ],
+          "seed": null,
+          "matches": [
+            {
+              "round": "R32",
+              "outcome": "LOSS",
+              "opponent": [
+                "Anna Hursey"
+              ],
+              "opponentCountry": "WAL",
+              "scores": [
+                [12, 14],
+                [11, 5],
+                [9, 11],
+                [8, 11]
+              ],
+              "date": null,
               "time": null
             }
           ]
