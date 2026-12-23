@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-23",
   "sport": "BADMINTON",
   "names": [
     {
@@ -79586,6 +79586,146 @@
                 [8, 11]
               ],
               "date": null,
+              "time": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wtt-results:singapore-smash-2026",
+      "name": "Singapore Smash 2026",
+      "shortName": "Singapore Smash",
+      "sport": "TABLE_TENNIS",
+      "ageCategory": "SENIOR",
+      "level": "MAJOR",
+      "officialTierName": "WTT Grand Smash",
+      "location": "Singapore",
+      "medals": false,
+      "timeZone": "Asia/Singapore",
+      "start": "2026-02-19",
+      "end": "2026-03-01",
+      "status": "FINISHED",
+      "coverage": "Backfill, from thebridge.in match reports. Only India's men's doubles and mixed doubles runs are captured; India's women's singles and other disciplines, and all Singaporean entries, were reported by other outlets but not found on an ALLOWED_SOURCE_HOSTS page, so they are left out rather than guessed.",
+      "sources": [
+        {
+          "label": "WTT Singapore Smash: Manav-Manush enter quarter-finals (The Bridge)",
+          "url": "https://thebridge.in/table-tennis/wtt-singapore-smash-manav-manush-enter-quarter-finals-56005",
+          "readOn": "2026-12-23"
+        },
+        {
+          "label": "WTT Singapore Smash: Manav-Manush become first Indians in Grand Smash semis (The Bridge)",
+          "url": "https://thebridge.in/table-tennis/wtt-singapore-smash-manav-manush-first-indians-semis-56015",
+          "readOn": "2026-12-23"
+        },
+        {
+          "label": "Singapore Smash: Manav-Manush face semi-final exit (The Bridge)",
+          "url": "https://thebridge.in/table-tennis/singapore-smash-manav-manush-face-semi-final-exit-56023",
+          "readOn": "2026-12-23"
+        }
+      ],
+      "notes": "Tournament start/end dates (19 Feb - 1 Mar 2026) are consistently reported by secondary sources (WTT prospectus, Singapore Sports Hub, news outlets) but no ALLOWED_SOURCE_HOSTS page states them directly; the India match dates below (23-27 Feb) are sourced to The Bridge. Manush Shah and Diya Chitale's mixed doubles round of 16 win over Singapore's Pang Koen and Zeng Jian has no date stated in the source. Manav Thakkar and Manush Shah had a first-round (R32) bye in men's doubles, not recorded as a match.",
+      "entries": [
+        {
+          "country": "IND",
+          "discipline": "MD",
+          "athletes": [
+            "Manav Thakkar",
+            "Manush Shah"
+          ],
+          "seed": 6,
+          "matches": [
+            {
+              "round": "R16",
+              "outcome": "WIN",
+              "opponent": [
+                "Guilherme Theodoro",
+                "Leonardo Iizuka"
+              ],
+              "opponentCountry": "BRA",
+              "scores": [
+                [11, 7],
+                [11, 5],
+                [11, 9]
+              ],
+              "date": "2026-02-24",
+              "time": null
+            },
+            {
+              "round": "QF",
+              "outcome": "WIN",
+              "opponent": [
+                "Martin Allegro",
+                "Adrien Rassenfosse"
+              ],
+              "opponentCountry": "BEL",
+              "scores": [
+                [11, 8],
+                [11, 9],
+                [11, 9]
+              ],
+              "date": "2026-02-25",
+              "time": null
+            },
+            {
+              "round": "SF",
+              "outcome": "LOSS",
+              "opponent": [
+                "Felix Lebrun",
+                "Alexis Lebrun"
+              ],
+              "opponentCountry": "FRA",
+              "scores": [
+                [6, 11],
+                [11, 7],
+                [10, 12],
+                [11, 9],
+                [8, 11]
+              ],
+              "date": "2026-02-27",
+              "time": null
+            }
+          ]
+        },
+        {
+          "country": "IND",
+          "discipline": "XD",
+          "athletes": [
+            "Manush Shah",
+            "Diya Chitale"
+          ],
+          "seed": null,
+          "matches": [
+            {
+              "round": "R16",
+              "outcome": "WIN",
+              "opponent": [
+                "Pang Koen",
+                "Zeng Jian"
+              ],
+              "opponentCountry": "SGP",
+              "scores": [
+                [11, 8],
+                [11, 4],
+                [11, 5]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "QF",
+              "outcome": "LOSS",
+              "opponent": [
+                "Bruna Takahashi",
+                "Hugo Calderano"
+              ],
+              "opponentCountry": "BRA",
+              "scores": [
+                [6, 11],
+                [9, 11],
+                [5, 11]
+              ],
+              "date": "2026-02-25",
               "time": null
             }
           ]
