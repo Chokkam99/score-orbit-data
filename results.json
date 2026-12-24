@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-23",
+  "updatedOn": "2026-12-24",
   "sport": "BADMINTON",
   "names": [
     {
@@ -79731,6 +79731,188 @@
           ]
         }
       ]
+    },
+    {
+      "id": "wtt-results:wtt-contender-tunis-2026",
+      "name": "WTT Contender Tunis 2026",
+      "shortName": "WTT Contender Tunis",
+      "sport": "TABLE_TENNIS",
+      "ageCategory": "SENIOR",
+      "level": "TOUR",
+      "officialTierName": "WTT Contender",
+      "location": "Tunis, Tunisia",
+      "medals": false,
+      "timeZone": "Africa/Tunis",
+      "start": "2026-03-23",
+      "end": "2026-03-28",
+      "status": "FINISHED",
+      "coverage": "Men's singles, men's doubles (semifinal only) and mixed doubles (final only) for the Indian entries named in The Bridge's match reports. No Wikipedia page exists for this event. Women's singles and women's doubles are mentioned by other outlets as having Indian entries but without names, opponents or scores on an allowed host, so they are left out.",
+      "sources": [
+        {
+          "label": "WTT Contender Tunis 2026: Manush Shah-Harmeet Desai in men's doubles final (The Bridge)",
+          "url": "https://thebridge.in/table-tennis/wtt-contender-tunis-2026-manush-shah-harmeet-desai-in-mens-doubles-final-56214",
+          "readOn": "2026-12-24"
+        }
+      ],
+      "notes": "Tournament dates are not stated by the source; 23-28 March 2026 (Monday-Saturday) is inferred from the article's publish date (29 March, a Sunday), its reference to the semifinal and final being played \"Saturday\", and the Monday-Saturday span of every other WTT Contender in this file. Men's doubles: Shah/Desai are known to have reached the final (article headline) against top seeds Florian Bourrassaud/Esteban Dorr (FRA), but the final's result is not confirmed by an allowed source host, so it is left out rather than guessed. Joao Geraldo's country is not given by the source. Round R16 for Shah's and Desai's second-round match is inferred from the draw position (a quarterfinal loss two rounds after a stated \"second round\" win implies R32-R16-QF).",
+      "entries": [
+        {
+          "country": "IND",
+          "discipline": "MS",
+          "athletes": [
+            "Manush Shah"
+          ],
+          "seed": 6,
+          "matches": [
+            {
+              "round": "R16",
+              "outcome": "WIN",
+              "opponent": [
+                "Harmeet Desai"
+              ],
+              "opponentCountry": "IND",
+              "scores": [
+                [6, 11],
+                [7, 11],
+                [11, 9],
+                [11, 3],
+                [11, 9]
+              ],
+              "date": null,
+              "time": null
+            },
+            {
+              "round": "QF",
+              "outcome": "LOSS",
+              "opponent": [
+                "Joao Geraldo"
+              ],
+              "opponentCountry": null,
+              "scores": [
+                [8, 11],
+                [2, 11],
+                [8, 11]
+              ],
+              "date": null,
+              "time": null
+            }
+          ]
+        },
+        {
+          "country": "IND",
+          "discipline": "MS",
+          "athletes": [
+            "Harmeet Desai"
+          ],
+          "seed": null,
+          "matches": [
+            {
+              "round": "R16",
+              "outcome": "LOSS",
+              "opponent": [
+                "Manush Shah"
+              ],
+              "opponentCountry": "IND",
+              "scores": [
+                [11, 6],
+                [11, 7],
+                [9, 11],
+                [3, 11],
+                [9, 11]
+              ],
+              "date": null,
+              "time": null
+            }
+          ]
+        },
+        {
+          "country": "IND",
+          "discipline": "MD",
+          "athletes": [
+            "Manush Shah",
+            "Harmeet Desai"
+          ],
+          "seed": 2,
+          "matches": [
+            {
+              "round": "SF",
+              "outcome": "WIN",
+              "opponent": [
+                "Snehit Suravajjula",
+                "Akash Pal"
+              ],
+              "opponentCountry": "IND",
+              "scores": [
+                [9, 11],
+                [5, 11],
+                [11, 7],
+                [11, 5],
+                [11, 8]
+              ],
+              "date": null,
+              "time": null
+            }
+          ]
+        },
+        {
+          "country": "IND",
+          "discipline": "MD",
+          "athletes": [
+            "Snehit Suravajjula",
+            "Akash Pal"
+          ],
+          "seed": null,
+          "matches": [
+            {
+              "round": "SF",
+              "outcome": "LOSS",
+              "opponent": [
+                "Manush Shah",
+                "Harmeet Desai"
+              ],
+              "opponentCountry": "IND",
+              "scores": [
+                [11, 9],
+                [11, 5],
+                [7, 11],
+                [5, 11],
+                [8, 11]
+              ],
+              "date": null,
+              "time": null
+            }
+          ]
+        },
+        {
+          "country": "IND",
+          "discipline": "XD",
+          "athletes": [
+            "Manush Shah",
+            "Diya Chitale"
+          ],
+          "seed": 1,
+          "matches": [
+            {
+              "round": "F",
+              "outcome": "LOSS",
+              "opponent": [
+                "Alvaro Robles",
+                "Maria Xiao"
+              ],
+              "opponentCountry": "ESP",
+              "scores": [
+                [9, 11],
+                [13, 11],
+                [10, 12],
+                [5, 11]
+              ],
+              "date": null,
+              "time": null
+            }
+          ]
+        }
+      ]
     }
+
   ]
 }
