@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-21",
+  "updatedOn": "2026-12-28",
   "sport": "BADMINTON",
   "events": [
     {
@@ -14,16 +14,50 @@
       "location": "Kuala Lumpur, Malaysia",
       "start": "2027-01-21",
       "end": "2027-01-31",
-      "entriesPublished": false,
-      "entries": [],
-      "sources": [
+      "entriesPublished": true,
+      "entries": [
         {
-          "label": "2027 BWF World Tour (Wikipedia)",
-          "url": "https://en.wikipedia.org/wiki/2027_BWF_World_Tour",
-          "readOn": "2026-11-02"
+          "country": "IND",
+          "discipline": "MS",
+          "athletes": [
+            "Lakshya Sen"
+          ],
+          "seed": 9
+        },
+        {
+          "country": "SGP",
+          "discipline": "MS",
+          "athletes": [
+            "Loh Kean Yew"
+          ],
+          "seed": 11
+        },
+        {
+          "country": "IND",
+          "discipline": "WS",
+          "athletes": [
+            "Pusarla Venkata Sindhu"
+          ],
+          "seed": 5
+        },
+        {
+          "country": "IND",
+          "discipline": "MD",
+          "athletes": [
+            "Satwiksairaj Rankireddy",
+            "Chirag Shetty"
+          ],
+          "seed": 5
         }
       ],
-      "notes": "Draw/entry list not yet published on the tour calendar page."
+      "sources": [
+        {
+          "label": "2027 Malaysia Open (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/2027_Malaysia_Open_(badminton)",
+          "readOn": "2026-12-28"
+        }
+      ],
+      "notes": "Only the seeded players are confirmed; the group-stage draw (this event is the first to use the experimental 3x15 rally point system) is not yet filled in, so unseeded IND/SGP entries, if any, are not yet known. No IND/SGP seed in WD or XD."
     },
     {
       "id": "bwf-upcoming:india-open-2027",
@@ -42,7 +76,7 @@
         {
           "label": "2027 BWF World Tour (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/2027_BWF_World_Tour",
-          "readOn": "2026-11-02"
+          "readOn": "2026-12-28"
         }
       ],
       "notes": "Draw/entry list not yet published on the tour calendar page."
@@ -200,7 +234,7 @@
         {
           "label": "2027 BWF World Tour (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/2027_BWF_World_Tour",
-          "readOn": "2026-11-16"
+          "readOn": "2026-12-28"
         }
       ],
       "notes": "Draw/entry list not yet published on the tour calendar page."
@@ -222,7 +256,7 @@
         {
           "label": "2027 BWF World Tour (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/2027_BWF_World_Tour",
-          "readOn": "2026-11-23"
+          "readOn": "2026-12-28"
         }
       ],
       "notes": "Draw/entry list not yet published on the tour calendar page."
@@ -244,7 +278,7 @@
         {
           "label": "2027 BWF World Tour (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/2027_BWF_World_Tour",
-          "readOn": "2026-11-23"
+          "readOn": "2026-12-28"
         }
       ],
       "notes": "Draw/entry list not yet published on the tour calendar page."
@@ -266,7 +300,7 @@
         {
           "label": "2027 BWF World Tour (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/2027_BWF_World_Tour",
-          "readOn": "2026-12-07"
+          "readOn": "2026-12-28"
         }
       ],
       "notes": "No entry list published yet; the 2027 All England Open's own Wikipedia page does not exist yet."
@@ -288,7 +322,7 @@
         {
           "label": "2027 BWF World Tour (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/2027_BWF_World_Tour",
-          "readOn": "2026-12-21"
+          "readOn": "2026-12-28"
         }
       ],
       "notes": "Draw/entry list not yet published on the tour calendar page."
@@ -310,7 +344,7 @@
         {
           "label": "2027 BWF World Tour (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/2027_BWF_World_Tour",
-          "readOn": "2026-12-21"
+          "readOn": "2026-12-28"
         }
       ],
       "notes": "Draw/entry list not yet published on the tour calendar page."
@@ -332,7 +366,7 @@
         {
           "label": "2027 WTT Series (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/2027_WTT_Series",
-          "readOn": "2026-12-14"
+          "readOn": "2026-12-28"
         }
       ],
       "notes": "Draw/entry list not yet published; the event's own Wikipedia page does not exist yet."
@@ -354,7 +388,7 @@
         {
           "label": "2027 WTT Series (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/2027_WTT_Series",
-          "readOn": "2026-12-14"
+          "readOn": "2026-12-28"
         }
       ],
       "notes": "Draw/entry list not yet published; the event's own Wikipedia page does not exist yet."
@@ -376,7 +410,7 @@
         {
           "label": "2027 WTT Series (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/2027_WTT_Series",
-          "readOn": "2026-12-14"
+          "readOn": "2026-12-28"
         }
       ],
       "notes": "Host city/venue not yet announced (listed as TBC); draw/entry list not yet published, and the event has no own Wikipedia page yet."
@@ -398,7 +432,7 @@
         {
           "label": "2027 WTT Series (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/2027_WTT_Series",
-          "readOn": "2026-12-14"
+          "readOn": "2026-12-28"
         }
       ],
       "notes": "Draw/entry list not yet published; the event's own Wikipedia page does not exist yet. Venue: The Kallang."
@@ -420,7 +454,7 @@
         {
           "label": "2027 WTT Series (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/2027_WTT_Series",
-          "readOn": "2026-12-14"
+          "readOn": "2026-12-28"
         }
       ],
       "notes": "Draw/entry list not yet published; the event's own Wikipedia page does not exist yet."
@@ -442,7 +476,7 @@
         {
           "label": "2027 WTT Series (Wikipedia)",
           "url": "https://en.wikipedia.org/wiki/2027_WTT_Series",
-          "readOn": "2026-12-14"
+          "readOn": "2026-12-28"
         }
       ],
       "notes": "Draw/entry list not yet published; the event's own Wikipedia page does not exist yet."
