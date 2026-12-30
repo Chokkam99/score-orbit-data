@@ -16,6 +16,10 @@ entry must repeat that name, gender and kind (a bare MT or WT, as in racket spor
 sport's laws (judges' votes, set points, who must be ahead, DRAW, what a method allows) are read from
 its rules.json block; see check_score_match and score_rules_problems.
 
+Placing sports (athletics, shooting, weightlifting; rules.json `scoreFormat: "placing"`): an entry has no
+opponent and no matches. It holds `stages` (a heat, qualification, a final), each with a place and a mark,
+and an event may carry the `podium` of each discipline; see check_stages and check_podium.
+
 Content checks: readOn and updatedOn may not be in the future (UTC today + 1 day); source
 URLs must use a host in ALLOWED_SOURCE_HOSTS; a knockout loss must be an entry's last decided
 match (check_progression says which formats are exempt).
@@ -144,6 +148,18 @@ GENDERS = ("M", "W", "X")
 NO_SCORE_OUTCOMES = ("SCHEDULED", "BYE", "WALKOVER_WIN", "WALKOVER_LOSS")
 # "m:ss" as the cards write it: minutes without a leading zero, two-digit seconds ("2:31", "0:04").
 METHOD_TIME_RE = re.compile(r"(0|[1-9][0-9]?):[0-5][0-9]")
+# Placing sports (rules.json `scoreFormat: "placing"`): stages with a place and a mark, no opponent.
+PLACING_FORMAT = "placing"
+# A mark is written as the page prints it; its shape must fit the discipline's `unit`.
+MARK_SHAPES = {
+    "s": (re.compile(r"[0-9]{1,2}\.[0-9]{1,3}|[0-9]{1,2}:[0-5][0-9](\.[0-9]{1,3})?|[0-9]{1,2}:[0-5][0-9]:[0-5][0-9]"),
+          "a time like '11.43', '1:44.48' or '2:09:44'"),
+    "m": (re.compile(r"[0-9]{1,3}\.[0-9]{2}"), "a distance or height in metres like '85.69'"),
+    "pts": (re.compile(r"[0-9]{1,4}(\.[0-9])?(-[0-9]{1,3}x)?"), "points like '7934', '252.4' or '582-21x'"),
+    "kg": (re.compile(r"[1-9][0-9]{0,2}"), "whole kilograms like '199'"),
+}
+# Shooting's "ranking points only": the shooter has a place and a score but may not enter the final.
+RANKED_STATUSES = {"RPO"}
 METHOD_SCORE_POLICIES = ("pair", "empty", "any")
 LEVEL_WIN_POLICIES = ("never", "tiebreak", "any")
 
@@ -681,6 +697,11 @@ def is_score_sport(rules):
     return rules.get("scoreFormat") == SCORE_FORMAT
 
 
+def is_placing_sport(rules):
+    """True for a sport whose entries are placed, with no opponent (rules.json `scoreFormat: "placing"`)."""
+    return rules.get("scoreFormat") == PLACING_FORMAT
+
+
 def is_int(value):
     return isinstance(value, int) and not isinstance(value, bool)
 
@@ -695,15 +716,18 @@ def read_pair(path, ctx, label, value, errors):
 
 
 def athlete_range(rule):
-    """(fewest, most) athletes a score-sport discipline lists: its kind's range, or its pinned `athletes`."""
+    """(fewest, most) athletes a discipline of a score or placing sport lists: its kind's range, its pinned
+    `athletes`, or its kind's range from `minAthletes` up (a relay names 4 to 6 runners)."""
     low, high = KIND_ATHLETES.get(rule.get("kind"), (0, 0))
     if is_int(rule.get("athletes")):
         low = high = rule["athletes"]
+    elif is_int(rule.get("minAthletes")):
+        low = rule["minAthletes"]
     return low, high
 
 
 def check_score_discipline(path, ctx, entry, rules, errors):
-    """A score-sport entry: `discipline` is one of the sport's codes, `disciplineName`, `gender` and `kind`
+    """A score or placing sport's entry: `discipline` is one of the sport's codes, `disciplineName`, `gender` and `kind`
     repeat what rules.json says for that code, and `athletes` fits the kind. Returns the code's rules.json
     object, or None when the code is unknown.
 
@@ -968,7 +992,220 @@ def check_racket_discipline(path, ctx, entry, rules, errors, event_id):
                 )
 
 
-def check_entry(path, ctx, entry, rules, errors, is_results, event_id=None):
+def mark_value(mark, unit):
+    """A mark as something to compare within one unit, larger is more: seconds, metres, kilograms, or
+    points then inner tens. None when the mark is missing or malformed (reported elsewhere)."""
+    shape = MARK_SHAPES.get(unit)
+    if shape is None or not isinstance(mark, str) or not shape[0].fullmatch(mark):
+        return None
+    if unit == "s":
+        seconds = 0.0
+        for part in mark.split(":"):
+            seconds = seconds * 60 + float(part)
+        return (round(seconds, 3),)
+    points, _, inner = mark.partition("-")
+    return float(points), int(inner[:-1]) if inner else 0
+
+
+def check_mark(path, ctx, mark, unit, errors):
+    shape = MARK_SHAPES.get(unit)
+    if shape and (not isinstance(mark, str) or not shape[0].fullmatch(mark)):
+        errors.add(f"{path}: {ctx} mark {mark!r} must be {shape[1]}, as the page prints it")
+
+
+def check_place_order(path, ctx, rows, unit, errors):
+    """A better place never has a worse mark: `rows` are (place, mark, who) of one race, group or final.
+    Equal marks are fine (a photo finish, a countback, the lift made first)."""
+    known = [(place, mark_value(mark, unit), mark, who) for place, mark, who in rows if is_int(place)]
+    known = sorted((row for row in known if row[1] is not None), key=lambda row: row[0])
+    for better, worse in zip(known, known[1:]):
+        if better[0] == worse[0]:
+            continue
+        wrong = better[1] > worse[1] if unit == "s" else better[1] < worse[1]
+        # Inner tens are not printed on every row, so they only count when both rows have them.
+        if unit == "pts" and better[1][0] == worse[1][0] and not (better[1][1] and worse[1][1]):
+            wrong = False
+        if wrong:
+            errors.add(f"{path}: {ctx} place {better[0]} ({better[3]}, {better[2]}) has a worse mark than "
+                       f"place {worse[0]} ({worse[3]}, {worse[2]})")
+
+
+def check_stages(path, ctx, entry, disc_rule, rules, errors, event_status):
+    """A placing entry's `stages`, in order: the rounds it took part in, each a place and a mark.
+
+    - A stage is still to come (no place, no mark, no status), placed (`place`, with `mark` null only when
+      the page doesn't print one), or ended by a `status` (no place and no mark, except RPO).
+    - The app reads a placed stage before the final without `qualified` as the end of the run, so `place`
+      is written only once the page shows who went through. Nothing may follow a stage that ended the run.
+    - Weightlifting's `parts` (snatch, clean and jerk) add up to the total."""
+    if entry.get("matches"):
+        errors.add(f"{path}: {ctx} a placing sport has stages, not matches")
+    stages = entry.get("stages")
+    if not isinstance(stages, list) or not stages:
+        errors.add(f"{path}: {ctx} stages must be a non-empty list")
+        return
+    order = rules.get("stages", [])
+    unit = (disc_rule or {}).get("unit")
+    previous, ended = -1, None
+    for si, stage in enumerate(stages):
+        if not isinstance(stage, dict):
+            errors.add(f"{path}: {ctx} stages[{si}] must be an object")
+            continue
+        code = stage.get("stage")
+        sctx = f"{ctx} stages[{si}] {code}"
+        if code not in order:
+            errors.add(f"{path}: {sctx} stage {code!r} not in allowed set {order}")
+        else:
+            if order.index(code) <= previous:
+                errors.add(f"{path}: {sctx} is out of order; stages go {', '.join(order)}, each at most once")
+            previous = max(previous, order.index(code))
+        if ended:
+            errors.add(f"{path}: {sctx} follows {ended}, which ended the run")
+        for field in ("place", "mark"):
+            if field not in stage:
+                errors.add(f"{path}: {sctx} missing '{field}' (null when the page doesn't show it)")
+        place, of, mark = stage.get("place"), stage.get("of"), stage.get("mark")
+        status, qualified = stage.get("status"), stage.get("qualified")
+        if place is not None and (not is_int(place) or place < 1):
+            errors.add(f"{path}: {sctx} place must be a whole number from 1, or null, got {place!r}")
+            place = None
+        if of is not None:
+            if not is_int(of) or of < 1:
+                errors.add(f"{path}: {sctx} of must be a whole number from 1, got {of!r}")
+            elif place is not None and place > of:
+                errors.add(f"{path}: {sctx} place {place} is beyond the {of} who took part")
+        if "group" in stage and (not isinstance(stage["group"], str) or not stage["group"].strip()):
+            errors.add(f"{path}: {sctx} group must be a non-empty string or left out, got {stage['group']!r}")
+        if mark is not None:
+            check_mark(path, sctx, mark, unit, errors)
+            if place is None:
+                errors.add(f"{path}: {sctx} has a mark but no place; write both once the page shows them")
+            if stage.get("unit") != unit:
+                errors.add(f"{path}: {sctx} unit {stage.get('unit')!r} must be {unit!r} for this discipline")
+        if "status" in stage:
+            if status not in rules.get("stageStatuses", []):
+                errors.add(f"{path}: {sctx} status {status!r} not in {rules.get('stageStatuses', [])} (leave it out when there is none)")
+            elif status in RANKED_STATUSES:
+                if place is None or code == "F":
+                    errors.add(f"{path}: {sctx} status {status} goes with a place before the final")
+            elif place is not None or mark is not None:
+                errors.add(f"{path}: {sctx} status {status} has no place and no mark")
+        if "qualified" in stage:
+            if qualified not in ("Q", "q"):
+                errors.add(f"{path}: {sctx} qualified must be 'Q' or 'q', or left out, got {qualified!r}")
+            if code == "F":
+                errors.add(f"{path}: {sctx} qualified does not belong on the final")
+            if place is None or "status" in stage:
+                errors.add(f"{path}: {sctx} qualified needs a place and no status")
+        flags = stage.get("flags", [])
+        if not isinstance(flags, list) or any(flag not in rules.get("flags", []) for flag in flags):
+            errors.add(f"{path}: {sctx} flags must be a list from {rules.get('flags', [])}, got {flags!r}")
+        check_parts(path, sctx, stage, unit, rules, errors)
+        if stage.get("date") is not None:
+            check_iso_date(path, f"{sctx}.date", stage["date"], errors)
+        if stage.get("time") is not None:
+            check_iso_time(path, f"{sctx}.time", stage["time"], errors)
+        if place is None and "status" not in stage and event_status == "FINISHED":
+            errors.add(f"{path}: {sctx} has no place and no status but event status is FINISHED")
+        if "status" in stage or (place is not None and code != "F" and "qualified" not in stage):
+            ended = f"{code} ({status or 'not qualified'})"
+
+
+def check_parts(path, ctx, stage, unit, rules, errors):
+    """The labelled sub-marks of a stage (`parts`), only in a sport whose rules.json names them, in order.
+    With a total there are all of them and they add up to it; a bomb-out keeps the ones it has."""
+    if "parts" not in stage:
+        return
+    labels, parts = rules.get("parts", []), stage["parts"]
+    if not labels:
+        errors.add(f"{path}: {ctx} parts are not used in this sport")
+        return
+    if not isinstance(parts, list) or any(not isinstance(p, dict) for p in parts):
+        errors.add(f"{path}: {ctx} parts must be a list of {{label, mark}}")
+        return
+    got = [p.get("label") for p in parts]
+    if got != [label for label in labels if label in got]:
+        errors.add(f"{path}: {ctx} parts must be labelled {labels}, in that order, got {got}")
+        return
+    for part in parts:
+        check_mark(path, f"{ctx} {part['label']}", part.get("mark"), unit, errors)
+    values = [mark_value(p.get("mark"), unit) for p in parts]
+    total = mark_value(stage.get("mark"), unit)
+    if total is None or None in values:
+        return
+    if len(parts) != len(labels):
+        errors.add(f"{path}: {ctx} has a total, so parts must hold all of {labels}")
+    elif sum(v[0] for v in values) != total[0]:
+        errors.add(f"{path}: {ctx} {' + '.join(p['mark'] for p in parts)} is not the total {stage['mark']}")
+
+
+def check_podium(path, ctx, event, rules, errors):
+    """The optional event-level `podium` {discipline code: [{place, athletes, country, mark}]}, places 1 to
+    3 as the page shows them (a tie repeats a place), and its agreement with our own entries; then the
+    order of our entries that met in one race, group or final."""
+    known = rules.get("disciplines") if isinstance(rules.get("disciplines"), dict) else {}
+    entries = [e for e in event.get("entries") or [] if isinstance(e, dict)]
+    met = {}
+    for entry in entries:
+        for stage in entry.get("stages") or []:
+            if isinstance(stage, dict) and isinstance(entry.get("discipline"), str):
+                key = (entry["discipline"], str(stage.get("stage")), str(stage.get("group")))
+                who = " / ".join(str(a) for a in entry.get("athletes") or [])
+                met.setdefault(key, []).append((stage.get("place"), stage.get("mark"), who))
+    for (disc, stage, group), rows in met.items():
+        label = f"{ctx} {disc} {stage}" + (f" group {group}" if group != "None" else "")
+        check_place_order(path, label, rows, (known.get(disc) or {}).get("unit"), errors)
+
+    if "podium" not in event:
+        return
+    podium = event["podium"]
+    if not isinstance(podium, dict):
+        errors.add(f"{path}: {ctx} podium must be an object {{discipline code: [places]}}")
+        return
+    for disc, rows in podium.items():
+        pctx = f"{ctx} podium {disc}"
+        rule = known.get(disc)
+        if rule is None:
+            errors.add(f"{path}: {pctx} is not a discipline of this sport")
+            continue
+        ours = [e for e in entries if e.get("discipline") == disc]
+        if not ours:
+            errors.add(f"{path}: {pctx} has no entry of ours in that discipline")
+        if not isinstance(rows, list) or not rows or any(not isinstance(row, dict) for row in rows):
+            errors.add(f"{path}: {pctx} must be a non-empty list of {{place, athletes, country, mark}}")
+            continue
+        places = [row.get("place") for row in rows]
+        if any(not is_int(p) or not 1 <= p <= 3 for p in places) or places != sorted(places) or places[0] != 1:
+            errors.add(f"{path}: {pctx} places must run from 1 to 3 in order, got {places}")
+            continue
+        listed = set()
+        for row in rows:
+            athletes = row.get("athletes")
+            if (not isinstance(athletes, list) or any(not isinstance(a, str) or not a.strip() for a in athletes)
+                    or (not athletes and rule.get("kind") != "CREW")):
+                errors.add(f"{path}: {pctx} place {row['place']} needs a list of athlete names")
+                athletes = []
+            check_country(path, f"{pctx} place {row['place']}", row.get("country"), errors, allow_none=True)
+            if row.get("mark") is not None:
+                check_mark(path, f"{pctx} place {row['place']}", row["mark"], rule.get("unit"), errors)
+            listed.add((row["place"], row.get("country"), frozenset(athletes) if rule.get("kind") != "CREW" else None))
+        check_place_order(path, pctx, [(r["place"], r.get("mark"), r.get("country")) for r in rows], rule.get("unit"), errors)
+        finals = set()
+        for entry in ours:
+            athletes = entry.get("athletes")
+            names = frozenset(str(a) for a in athletes) if isinstance(athletes, list) else frozenset()
+            for stage in entry.get("stages") or []:
+                if isinstance(stage, dict) and stage.get("stage") == "F" and is_int(stage.get("place")) and stage["place"] <= 3:
+                    finals.add((stage["place"], entry.get("country"), names if rule.get("kind") != "CREW" else None))
+        countries = {e.get("country") for e in entries}
+        for place, country, names in sorted(finals - listed, key=str):
+            errors.add(f"{path}: {pctx} lacks our entry placed {place} ({country} {', '.join(sorted(names or []))})")
+        for place, country, names in sorted((row for row in listed - finals if row[1] in countries), key=str):
+            errors.add(f"{path}: {pctx} has {country} {', '.join(sorted(names or []))} at place {place}, "
+                       f"but no entry of ours has that place in the final")
+
+
+def check_entry(path, ctx, entry, rules, errors, is_results, event_id=None, event_status=None):
     for field in ENTRY_REQUIRED_COMMON:
         if field not in entry:
             errors.add(f"{path}: {ctx} entry missing '{field}'")
@@ -978,7 +1215,7 @@ def check_entry(path, ctx, entry, rules, errors, is_results, event_id=None):
     disc = entry.get("discipline")
     score_sport = is_score_sport(rules)
     disc_rule = None
-    if score_sport:
+    if score_sport or is_placing_sport(rules):
         disc_rule = check_score_discipline(path, ctx, entry, rules, errors)
     else:
         check_racket_discipline(path, ctx, entry, rules, errors, event_id)
@@ -986,7 +1223,11 @@ def check_entry(path, ctx, entry, rules, errors, is_results, event_id=None):
         if not isinstance(entry["seed"], int) or isinstance(entry["seed"], bool):
             errors.add(f"{path}: {ctx} seed must be an int or null")
 
-    if is_results:
+    if is_results and is_placing_sport(rules):
+        check_stages(path, ctx, entry, disc_rule, rules, errors, event_status)
+    elif is_results:
+        if "stages" in entry:
+            errors.add(f"{path}: {ctx} stages only belong in a placing sport; this sport records matches")
         matches = entry.get("matches")
         if not isinstance(matches, list):
             errors.add(f"{path}: {ctx} matches must be a list")
@@ -1205,9 +1446,57 @@ def score_rules_problems(rules):
     return problems
 
 
+def placing_rules_problems(rules):
+    """What is wrong with a placing sport's rules.json block, as short phrases (empty when it is usable).
+
+    It lists its events as `disciplines` {code: {name, gender, kind, unit[, athletes | minAthletes]}}, its
+    `stages` in order (the last is the final, F), its `stageStatuses` and `flags`, and optionally `parts`."""
+    problems = []
+    for key in ("stages", "levels", "ageCategories", "statuses", "stageStatuses", "flags"):
+        if not isinstance(rules.get(key), list) or not rules.get(key):
+            problems.append(f"{key} must be a non-empty list")
+    if isinstance(rules.get("stages"), list) and rules["stages"][-1:] != ["F"]:
+        problems.append("stages must end with the final, F")
+    for key in ("gameScoring", "rounds", "outcomes", "methods"):
+        if key in rules:
+            problems.append(f"has no {key} (a placing sport has no matches)")
+    disciplines = rules.get("disciplines")
+    if not isinstance(disciplines, dict) or not disciplines:
+        return problems + ["disciplines must be an object {code: {name, gender, kind, unit}}"]
+    for code, rule in disciplines.items():
+        where = f"discipline {code!r}"
+        if not code or " " in code or code in APP_ENUMS["disciplines"]:
+            problems.append(f"{where} must be a code without spaces that is not a racket code")
+        if not isinstance(rule, dict):
+            problems.append(f"{where} must be an object {{name, gender, kind, unit}}")
+            continue
+        if not isinstance(rule.get("name"), str) or not rule["name"].strip():
+            problems.append(f"{where} needs a non-empty name")
+        if rule.get("gender") not in GENDERS:
+            problems.append(f"{where} gender must be one of {', '.join(GENDERS)}, got {rule.get('gender')!r}")
+        if rule.get("unit") not in MARK_SHAPES:
+            problems.append(f"{where} unit must be one of {', '.join(MARK_SHAPES)}, got {rule.get('unit')!r}")
+        if rule.get("kind") not in ("SINGLE", "CREW"):
+            problems.append(f"{where} kind must be SINGLE or CREW, got {rule.get('kind')!r}")
+            continue
+        low, high = KIND_ATHLETES[rule["kind"]]
+        for key in ("athletes", "minAthletes"):
+            if key in rule and not (is_int(rule[key]) and low <= rule[key] <= high):
+                problems.append(f"{where} {key} must be a whole number from {low} to {high}, got {rule[key]!r}")
+    return problems
+
+
 def check_rules_against_app(rules_by_sport, errors):
     for sport, rules in rules_by_sport.items():
         score_sport = is_score_sport(rules)
+        if is_placing_sport(rules):
+            for problem in placing_rules_problems(rules):
+                errors.add(f"rules.json: {sport} {problem}")
+            for key in ("levels", "ageCategories", "statuses"):
+                extra = [v for v in rules.get(key, []) if v not in APP_ENUMS[key]]
+                if extra:
+                    errors.add(f"rules.json: {sport} {key} {extra!r} are not values the app knows")
+            continue
         if "gameScoring" in rules and not score_sport:
             problem = game_scoring_config_problem(rules["gameScoring"])
             if problem:
@@ -1351,13 +1640,17 @@ def validate_file(path, data, required_fields, non_null_fields, rules_by_sport, 
         status = event.get("status")
         for eni, entry in enumerate(entries):
             ectx = f"{ctx} entries[{eni}] ({entry.get('country')} {entry.get('discipline')})"
-            check_entry(path, ectx, entry, rules, errors, is_results, event_id=eid)
+            check_entry(path, ectx, entry, rules, errors, is_results, event_id=eid, event_status=status)
             if is_results and status == "FINISHED":
                 for mi, match in enumerate(entry.get("matches", []) or []):
                     if match.get("outcome") == "SCHEDULED":
                         errors.add(
                             f"{path}: {ectx} match[{mi}] is SCHEDULED but event status is FINISHED"
                         )
+        if is_results and is_placing_sport(rules):
+            check_podium(path, ctx, event, rules, errors)
+        elif "podium" in event:
+            errors.add(f"{path}: {ctx} podium only belongs on a results event of a placing sport")
     if shape_only_zones and notes is not None:
         notes.append(f"{path}: this machine has no time zone database, so {len(shape_only_zones)} timeZone "
                      f"value(s) were checked for their Area/Location shape only")

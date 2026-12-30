@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 1,
+  "updatedOn": "2026-12-30",
+  "sport": "BADMINTON",
+  "events": [
+    {
+      "id": "athletics-results:asian-games-2026",
+      "name": "Asian Games 2026",
+      "shortName": "Asian Games",
+      "sport": "ATHLETICS",
+      "ageCategory": "SENIOR",
+      "level": "MAJOR",
+      "officialTierName": null,
+      "location": "Nagoya, Japan",
+      "medals": true,
+      "timeZone": "Asia/Tokyo",
+      "start": "2026-09-23",
+      "end": "2026-09-29",
+      "status": "FINISHED",
+      "coverage": null,
+      "entries": [
+        {
+          "country": "SGP",
+          "discipline": "W-100",
+          "disciplineName": "Women's 100 m",
+          "gender": "W",
+          "kind": "SINGLE",
+          "athletes": [
+            "Shanti Pereira"
+          ],
+          "seed": null,
+          "stages": [
+            {
+              "stage": "H",
+              "place": 2,
+              "mark": "11.43",
+              "unit": "s",
+              "group": "1",
+              "of": 7,
+              "qualified": "Q"
+            },
+            {
+              "stage": "SF",
+              "place": 1,
+              "mark": "11.28",
+              "unit": "s",
+              "group": "1",
+              "qualified": "Q"
+            },
+            {
+              "stage": "F",
+              "place": 2,
+              "mark": "11.21",
+              "unit": "s",
+              "flags": [
+                "SB"
+              ]
+            }
+          ]
+        },
+        {
+          "country": "SGP",
+          "discipline": "W-100",
+          "disciplineName": "Women's 100 m",
+          "gender": "W",
+          "kind": "SINGLE",
+          "athletes": [
+            "Elizabeth-Ann Tan"
+          ],
+          "seed": null,
+          "stages": [
+            {
+              "stage": "H",
+              "place": 4,
+              "mark": "11.79",
+              "unit": "s",
+              "group": "2",
+              "qualified": "q"
+            },
+            {
+              "stage": "SF",
+              "place": 7,
+              "mark": "11.72",
+              "unit": "s",
+              "group": "2"
+            }
+          ]
+        },
+        {
+          "country": "IND",
+          "discipline": "M-JT",
+          "disciplineName": "Men's javelin throw",
+          "gender": "M",
+          "kind": "SINGLE",
+          "athletes": [
+            "Yashvir Singh"
+          ],
+          "seed": null,
+          "stages": [
+            {
+              "stage": "F",
+              "place": 2,
+              "mark": "85.72",
+              "unit": "m",
+              "of": 14,
+              "flags": [
+                "PB"
+              ],
+              "date": "2026-09-28"
+            }
+          ]
+        },
+        {
+          "country": "IND",
+          "discipline": "M-JT",
+          "disciplineName": "Men's javelin throw",
+          "gender": "M",
+          "kind": "SINGLE",
+          "athletes": [
+            "Rohit Yadav"
+          ],
+          "seed": null,
+          "stages": [
+            {
+              "stage": "F",
+              "place": 3,
+              "mark": "84.35",
+              "unit": "m",
+              "of": 14,
+              "date": "2026-09-28"
+            }
+          ]
+        },
+        {
+          "country": "IND",
+          "discipline": "M-DEC",
+          "disciplineName": "Men's decathlon",
+          "gender": "M",
+          "kind": "SINGLE",
+          "athletes": [
+            "Tejaswin Shankar"
+          ],
+          "seed": null,
+          "stages": [
+            {
+              "stage": "F",
+              "place": 3,
+              "mark": "7934",
+              "unit": "pts"
+            }
+          ]
+        }
+      ],
+      "podium": {
+        "W-100": [
+          {
+            "place": 1,
+            "athletes": [
+              "Chen Yujie"
+            ],
+            "country": "CHN",
+            "mark": "11.06"
+          },
+          {
+            "place": 2,
+            "athletes": [
+              "Shanti Pereira"
+            ],
+            "country": "SGP",
+            "mark": "11.21"
+          },
+          {
+            "place": 3,
+            "athletes": [
+              "Edidiong Odiong"
+            ],
+            "country": "BRN",
+            "mark": "11.33"
+          }
+        ],
+        "M-JT": [
+          {
+            "place": 1,
+            "athletes": [
+              "Rumesh Pathirage"
+            ],
+            "country": "SRI",
+            "mark": "88.55"
+          },
+          {
+            "place": 2,
+            "athletes": [
+              "Yashvir Singh"
+            ],
+            "country": "IND",
+            "mark": "85.72"
+          },
+          {
+            "place": 3,
+            "athletes": [
+              "Rohit Yadav"
+            ],
+            "country": "IND",
+            "mark": "84.35"
+          }
+        ]
+      },
+      "notes": null,
+      "sources": [
+        {
+          "label": "Wikipedia: Athletics at the 2026 Asian Games – Women's 100 metres",
+          "url": "https://en.wikipedia.org/wiki/Athletics_at_the_2026_Asian_Games_–_Women's_100_metres",
+          "readOn": "2026-12-30"
+        },
+        {
+          "label": "Wikipedia: Athletics at the 2026 Asian Games – Men's javelin throw",
+          "url": "https://en.wikipedia.org/wiki/Athletics_at_the_2026_Asian_Games_–_Men's_javelin_throw",
+          "readOn": "2026-12-30"
+        },
+        {
+          "label": "Wikipedia: Athletics at the 2026 Asian Games – Men's decathlon",
+          "url": "https://en.wikipedia.org/wiki/Athletics_at_the_2026_Asian_Games_–_Men's_decathlon",
+          "readOn": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "athletics-results:doha-diamond-league-2026",
+      "name": "Doha Diamond League 2026",
+      "shortName": "Doha Diamond League",
+      "sport": "ATHLETICS",
+      "ageCategory": "SENIOR",
+      "level": "TOUR",
+      "officialTierName": null,
+      "location": "Doha, Qatar",
+      "medals": false,
+      "timeZone": "Asia/Qatar",
+      "start": "2026-06-19",
+      "end": "2026-06-19",
+      "status": "FINISHED",
+      "coverage": null,
+      "entries": [
+        {
+          "country": "IND",
+          "discipline": "M-JT",
+          "disciplineName": "Men's javelin throw",
+          "gender": "M",
+          "kind": "SINGLE",
+          "athletes": [
+            "Neeraj Chopra"
+          ],
+          "seed": null,
+          "stages": [
+            {
+              "stage": "F",
+              "place": 4,
+              "mark": "85.69",
+              "unit": "m",
+              "of": 9,
+              "flags": [
+                "SB"
+              ]
+            }
+          ]
+        }
+      ],
+      "podium": {
+        "M-JT": [
+          {
+            "place": 1,
+            "athletes": [
+              "Rumesh Tharanga"
+            ],
+            "country": "SRI",
+            "mark": "88.68"
+          },
+          {
+            "place": 2,
+            "athletes": [
+              "Anderson Peters"
+            ],
+            "country": "GRN",
+            "mark": "86.38"
+          },
+          {
+            "place": 3,
+            "athletes": [
+              "Curtis Thompson"
+            ],
+            "country": "USA",
+            "mark": "85.99"
+          }
+        ]
+      },
+      "notes": null,
+      "sources": [
+        {
+          "label": "Wikipedia: 2026 Doha Diamond League",
+          "url": "https://en.wikipedia.org/wiki/2026_Doha_Diamond_League",
+          "readOn": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "shooting-results:asian-games-2026",
+      "name": "Asian Games 2026",
+      "shortName": "Asian Games",
+      "sport": "SHOOTING",
+      "ageCategory": "SENIOR",
+      "level": "MAJOR",
+      "officialTierName": null,
+      "location": "Nagoya, Japan",
+      "medals": true,
+      "timeZone": "Asia/Tokyo",
+      "start": "2026-09-20",
+      "end": "2026-10-01",
+      "status": "FINISHED",
+      "coverage": null,
+      "entries": [
+        {
+          "country": "IND",
+          "discipline": "M-10AR",
+          "disciplineName": "Men's 10 m air rifle",
+          "gender": "M",
+          "kind": "SINGLE",
+          "athletes": [
+            "Himanshu Dhillon"
+          ],
+          "seed": null,
+          "stages": [
+            {
+              "stage": "Q",
+              "place": 7,
+              "mark": "630.0",
+              "unit": "pts",
+              "qualified": "Q"
+            },
+            {
+              "stage": "F",
+              "place": 2,
+              "mark": "252.4",
+              "unit": "pts",
+              "of": 8
+            }
+          ]
+        },
+        {
+          "country": "IND",
+          "discipline": "M-10AR",
+          "disciplineName": "Men's 10 m air rifle",
+          "gender": "M",
+          "kind": "SINGLE",
+          "athletes": [
+            "Rudrankksh Patil"
+          ],
+          "seed": null,
+          "stages": [
+            {
+              "stage": "Q",
+              "place": 3,
+              "mark": "631.8",
+              "unit": "pts",
+              "qualified": "Q"
+            },
+            {
+              "stage": "F",
+              "place": 3,
+              "mark": "230.9",
+              "unit": "pts",
+              "of": 8
+            }
+          ]
+        },
+        {
+          "country": "IND",
+          "discipline": "M-10AR",
+          "disciplineName": "Men's 10 m air rifle",
+          "gender": "M",
+          "kind": "SINGLE",
+          "athletes": [
+            "Parth Rakesh Mane"
+          ],
+          "seed": null,
+          "stages": [
+            {
+              "stage": "Q",
+              "place": 11,
+              "mark": "628.3",
+              "unit": "pts"
+            }
+          ]
+        }
+      ],
+      "podium": {
+        "M-10AR": [
+          {
+            "place": 1,
+            "athletes": [
+              "Sheng Lihao"
+            ],
+            "country": "CHN",
+            "mark": "254.2"
+          },
+          {
+            "place": 2,
+            "athletes": [
+              "Himanshu Dhillon"
+            ],
+            "country": "IND",
+            "mark": "252.4"
+          },
+          {
+            "place": 3,
+            "athletes": [
+              "Rudrankksh Patil"
+            ],
+            "country": "IND",
+            "mark": "230.9"
+          }
+        ]
+      },
+      "notes": null,
+      "sources": [
+        {
+          "label": "Wikipedia: Shooting at the 2026 Asian Games – Men's 10 metre air rifle",
+          "url": "https://en.wikipedia.org/wiki/Shooting_at_the_2026_Asian_Games_–_Men's_10_metre_air_rifle",
+          "readOn": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "weightlifting-results:asian-games-2026",
+      "name": "Asian Games 2026",
+      "shortName": "Asian Games",
+      "sport": "WEIGHTLIFTING",
+      "ageCategory": "SENIOR",
+      "level": "MAJOR",
+      "officialTierName": null,
+      "location": "Nagoya, Japan",
+      "medals": true,
+      "timeZone": "Asia/Tokyo",
+      "start": "2026-09-23",
+      "end": "2026-09-29",
+      "status": "FINISHED",
+      "coverage": null,
+      "entries": [
+        {
+          "country": "IND",
+          "discipline": "W49",
+          "disciplineName": "Women's 49 kg",
+          "gender": "W",
+          "kind": "SINGLE",
+          "athletes": [
+            "Mirabai Chanu"
+          ],
+          "seed": null,
+          "stages": [
+            {
+              "stage": "F",
+              "place": 2,
+              "mark": "198",
+              "unit": "kg",
+              "group": "A",
+              "of": 8,
+              "parts": [
+                {
+                  "label": "Snatch",
+                  "mark": "87"
+                },
+                {
+                  "label": "Clean and jerk",
+                  "mark": "111"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "podium": {
+        "W49": [
+          {
+            "place": 1,
+            "athletes": [
+              "Ri Song-gum"
+            ],
+            "country": "PRK",
+            "mark": "215"
+          },
+          {
+            "place": 2,
+            "athletes": [
+              "Mirabai Chanu"
+            ],
+            "country": "IND",
+            "mark": "198"
+          },
+          {
+            "place": 3,
+            "athletes": [
+              "Luluk Diana Tri Wijayana"
+            ],
+            "country": "INA",
+            "mark": "191"
+          }
+        ]
+      },
+      "notes": null,
+      "sources": [
+        {
+          "label": "Wikipedia: Weightlifting at the 2026 Asian Games – Women's 49 kg",
+          "url": "https://en.wikipedia.org/wiki/Weightlifting_at_the_2026_Asian_Games_–_Women's_49_kg",
+          "readOn": "2026-12-30"
+        }
+      ]
+    }
+  ]
+}
