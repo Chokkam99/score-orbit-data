@@ -312,6 +312,8 @@ no `qualified` as the end of the run.
 
 An event may carry `podium`, the first three of a discipline whatever their country, for a discipline we
 have an entry in: `{"M-JT": [{"place": 1, "athletes": ["..."], "country": "SRI", "mark": "88.55"}, ...]}`.
+Write it whenever the page shows the top three, at events without medals too, and write `of` when the
+page shows the whole field: the app compares our athletes with the podium ("4th of 9").
 Where a page lists medallists only, record our medallists with a single `F` stage and say "Medallists
 only" in `coverage`. An athlete the page doesn't show is left out, never shown as out.
 
