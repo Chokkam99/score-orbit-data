@@ -22,6 +22,8 @@ phones read, after raw.githubusercontent.com's short cache (a few minutes).
   The file also holds rules for five sports that score one result per side instead of games:
   `BOXING`, `WRESTLING`, `ARCHERY`, `HOCKEY`, `KABADDI` (see "Score sports"). Their ids use
   `<sport>-results:` and `<sport>-upcoming:`, for example `boxing-results:world-championships-2025`.
+  Three more sports record a place and a mark instead of a match: `ATHLETICS`, `SHOOTING`,
+  `WEIGHTLIFTING` (see "Placing sports"), with ids in the same pattern.
 - `validate.py`: the validator described below. `tests/test_validate.py`: its self-tests.
 - `names_report.py`: lists spellings that may be the same person and are not in `names` yet (see
   "Player names"). `tests/test_names_report.py`: its self-tests.
@@ -274,6 +276,56 @@ Some events are covered on Wikipedia by medallists only, with no bouts or matche
 stages and Finals, and archery World Cup stages and the Final. Nothing is recorded for them yet. A
 match is never built from a medal list. The placing format (slice S4) is meant to carry "won gold"
 for such events without a match.
+
+## Placing sports
+
+Athletics, shooting and weightlifting have no opponent. Their blocks in `rules.json` say
+`"scoreFormat": "placing"`, and an entry holds `stages` in place of `matches`: one row for each round it
+took part in, in order. The validator accepts these sports now. Data for them is published only once an
+app build that reads them is out; older builds skip the events. Only `SENIOR` events are accepted.
+
+```json
+{"country": "IND", "discipline": "W49", "disciplineName": "Women's 49 kg", "gender": "W", "kind": "SINGLE",
+ "athletes": ["Mirabai Chanu"], "seed": null,
+ "stages": [{"stage": "F", "place": 2, "mark": "199", "unit": "kg",
+             "parts": [{"label": "Snatch", "mark": "84"}, {"label": "Clean and jerk", "mark": "115"}]}]}
+```
+
+(The numbers only show the shape.) Disciplines work as in the score sports, and each also has a `unit`.
+A relay lists 4 to 6 runners.
+
+| Field | Meaning |
+| --- | --- |
+| `stage` | Athletics `H` (heats), `R2` (second round), `Q` (qualification), `SF`, `F`. Shooting `Q`, `F`. Weightlifting `F`. |
+| `place` | The place in that heat, group or final. Always written; `null` until known, or with a `status`. |
+| `mark` | As the page prints it ("1:44.48", "85.69", "582-21x", "199"). Always written; `null` when there is none. |
+| `unit` | `s`, `m`, `pts` or `kg`; needed with a mark. |
+| `group`, `of` | Optional: the heat or group ("2", "A"), and how many took part in it. |
+| `qualified` | `Q` or `q`, the page's own, on a stage before the final. |
+| `status` | Athletics `DNS`, `DNF`, `DQ`, `NM`, `NH`. Shooting `DNS`, `DNF`, `DQ`, `RPO`. Weightlifting `DNS`, `DQ`, `NT`. |
+| `flags` | Optional list such as `["NR"]`; the allowed ones are in `rules.json`. |
+| `parts` | Weightlifting only: the snatch and the clean and jerk. |
+| `date`, `time` | Optional: the stage's local date and start time. |
+
+**Before the final, write `place` only once the page shows who went through.** The app reads a place with
+no `qualified` as the end of the run.
+
+An event may carry `podium`, the first three of a discipline whatever their country, for a discipline we
+have an entry in: `{"M-JT": [{"place": 1, "athletes": ["..."], "country": "SRI", "mark": "88.55"}, ...]}`.
+Write it whenever the page shows the top three, at events without medals too, and write `of` when the
+page shows the whole field: the app compares our athletes with the podium ("4th of 9").
+Where a page lists medallists only, record our medallists with a single `F` stage and say "Medallists
+only" in `coverage`. An athlete the page doesn't show is left out, never shown as out.
+
+The validator checks that:
+
+- stages are the sport's own, in order, each at most once, and nothing follows a stage that ended the run;
+- a mark fits its unit and has a place; a `status` has neither, except `RPO` (ranking points only), which
+  keeps its place and is only used before the final;
+- a stage with no place and no status is only in an event that is still on;
+- a better place never has a worse mark, among our entries and on the podium;
+- the snatch and the clean and jerk add up to the total;
+- the podium agrees with our entries that finished in the first three, both ways.
 
 ## Results event fields: medals and timeZone
 

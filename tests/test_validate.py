@@ -953,7 +953,7 @@ class ScoreRulesJsonTest(ScoreCase):
             self.assertEqual({d["kind"] for d in RULES[sport]["disciplines"].values()}, {"TEAM"})
 
     def test_draw_is_an_outcome_of_hockey_and_kabaddi_only(self):
-        with_draw = {sport for sport, rules in RULES.items() if "DRAW" in rules["outcomes"]}
+        with_draw = {sport for sport, rules in RULES.items() if "DRAW" in rules.get("outcomes", [])}
         self.assertEqual(with_draw, {"HOCKEY", "KABADDI"})
 
     def test_third_place_matches_follow_the_spec(self):
@@ -1842,6 +1842,147 @@ class RealScoreMatchesTest(Base):
         self.assertOk(w.run())
         w.badminton_matches()[0]["scores"] = [[30, 2], [21, 10]]  # a racket game law still applies
         self.assertFails(w.run(), "game 1 score 30-2 is not a legal game")
+
+
+# ---------------------------------------------------------------------------------------------------------
+# Placing sports: athletics, shooting, weightlifting (rules.json `scoreFormat: "placing"`).
+# Marks and places are from the Wikipedia pages read in the app repo's docs/sports-expansion/probes.
+# ---------------------------------------------------------------------------------------------------------
+def spec_of(sport, code):
+    rule = RULES[sport]["disciplines"][code]
+    return {"discipline": code, "disciplineName": rule["name"], "gender": rule["gender"], "kind": rule["kind"]}
+
+
+def stage(code, place, mark, unit="s", **extra):
+    out = {"stage": code, "place": place, "mark": mark, "date": None, "time": None, **extra}
+    if mark is not None:
+        out["unit"] = unit
+    return out
+
+
+def placing_entry(sport, code, stages, athletes=("Test Player",), country="IND"):
+    return {"country": country, "athletes": list(athletes), "seed": None, "stages": stages, **spec_of(sport, code)}
+
+
+def pereira():
+    return placing_entry("ATHLETICS", "W-100", [
+        stage("H", 2, "11.43", group="1", qualified="Q"),
+        stage("SF", 1, "11.28", group="1", qualified="Q"),
+        stage("F", 2, "11.21", flags=["SB"]),
+    ], ["Shanti Pereira"], "SGP")
+
+
+def chanu(**changes):
+    final = stage("F", 2, "198", "kg", parts=[{"label": "Snatch", "mark": "87"}, {"label": "Clean and jerk", "mark": "111"}])
+    final.update(changes)
+    return placing_entry("WEIGHTLIFTING", "W49", [final], ["Mirabai Chanu"])
+
+
+class PlacingTest(ScoreCase):
+    def check(self, sport, *entries, **event):
+        return score_errors([score_event(sport, list(entries), **event)])
+
+    def athletics(self, code, *stages, **event):
+        return self.check("ATHLETICS", placing_entry("ATHLETICS", code, list(stages)), **event)
+
+    def test_real_runs_are_accepted(self):
+        self.assertClean(self.check("ATHLETICS", pereira(), medals=True))
+        self.assertClean(self.athletics("M-JT", stage("Q", 3, "84.85", "m", group="A", qualified="Q"), stage("F", 8, "84.03", "m", of=12)))
+        self.assertClean(self.athletics("M-DEC", stage("F", 2, "7934", "pts")))
+        self.assertClean(self.athletics("M-MAR", stage("F", 40, "2:09:44")))
+        self.assertClean(self.check("SHOOTING", placing_entry("SHOOTING", "W-10AR", [stage("Q", 3, "634.1", "pts", qualified="Q"), stage("F", 6, None)])))
+        self.assertClean(self.check("SHOOTING", placing_entry("SHOOTING", "W-10AP", [stage("Q", 5, "582-19x", "pts", status="RPO")])))
+        self.assertClean(self.check("WEIGHTLIFTING", chanu(), medals=True))
+
+    def test_results_read_from_2026_pages_are_accepted(self):
+        """tests/placing-2026.json: runs copied from Wikipedia on 2026-12-30. The app's tests read the same file."""
+        events = json.loads((Path(__file__).parent / "placing-2026.json").read_text(encoding="utf-8"))["events"]
+        self.assertEqual({event["sport"] for event in events}, {"ATHLETICS", "SHOOTING", "WEIGHTLIFTING"})
+        self.assertClean(score_errors(events))
+
+    def test_three_blocks_are_placing_sports_with_consistent_names(self):
+        for sport in ("ATHLETICS", "SHOOTING", "WEIGHTLIFTING"):
+            self.assertEqual(RULES[sport]["scoreFormat"], "placing")
+            names = [rule["name"] for rule in RULES[sport]["disciplines"].values()]
+            self.assertEqual(len(names), len(set(names)), sport)
+
+    def test_a_broken_rules_block_is_reported(self):
+        def broken(edit):
+            return rules_errors(edited_rules(lambda r: edit(r["ATHLETICS"])))
+        self.assertProblem(broken(lambda b: b["disciplines"]["M-100"].update(unit="yd")), "unit must be one of")
+        self.assertProblem(broken(lambda b: b.update(stages=["F", "H"])), "stages must end with the final")
+        self.assertProblem(broken(lambda b: b.update(rounds=["F"])), "has no rounds")
+        self.assertProblem(broken(lambda b: b["disciplines"]["M-4X100"].update(kind="TEAM")), "kind must be SINGLE or CREW")
+
+    def test_stages_replace_matches(self):
+        entry_ = pereira()
+        entry_["matches"] = [match("F", "WIN", [[1, 0]])]
+        self.assertOneProblem(self.check("ATHLETICS", entry_), "stages, not matches")
+        self.assertOneProblem(self.athletics("M-100"), "stages must be a non-empty list")
+        boxer = score_entry(BOX_M60, [score_match("QF", "LOSS", [[1, 4]])])
+        boxer["stages"] = []
+        self.assertOneProblem(score_errors([score_event("BOXING", [boxer])]), "stages only belong in a placing sport")
+
+    def test_stage_order_and_vocabulary(self):
+        self.assertOneProblem(self.athletics("M-100", stage("SF", 1, "10.1", qualified="Q"), stage("H", 1, "10.2", qualified="Q")), "out of order")
+        self.assertProblem(self.check("WEIGHTLIFTING", placing_entry("WEIGHTLIFTING", "M60", [stage("Q", 1, "250", "kg", qualified="Q")])), "not in allowed set")
+
+    def test_nothing_follows_a_stage_that_ended_the_run(self):
+        self.assertOneProblem(self.athletics("M-100", stage("H", 6, "10.60"), stage("SF", 5, "10.50")), "follows H (not qualified)")
+        self.assertProblem(self.athletics("M-100", stage("H", None, None, status="DNS"), stage("F", 5, "10.50")), "follows H (DNS)")
+
+    def test_marks_fit_the_unit(self):
+        for code, unit, bad in (("M-100", "s", "11,43"), ("M-JT", "m", "85.6"), ("M-DEC", "pts", "7,934"), ("M-1500", "s", "3:61.00")):
+            self.assertProblem(self.athletics(code, stage("F", 4, bad, unit)), "as the page prints it")
+        self.assertOneProblem(self.athletics("M-100", stage("F", 4, "10.10", "m")), "unit 'm' must be 's'")
+
+    def test_place_mark_and_status_go_together(self):
+        self.assertProblem(self.athletics("M-100", stage("F", None, "10.10")), "a mark but no place")
+        self.assertOneProblem(self.athletics("M-100", stage("F", 9, "10.10", of=8)), "beyond the 8")
+        self.assertOneProblem(self.athletics("M-JT", stage("F", 12, None, "m", status="NM")), "has no place and no mark")
+        self.assertOneProblem(self.athletics("M-100", stage("F", None, None, status="LOST")), "status 'LOST'")
+        self.assertProblem(self.athletics("M-100", stage("F", 1, "10.10", qualified="Q")), "does not belong on the final")
+
+    def test_a_stage_still_to_come_only_while_the_event_is_on(self):
+        stages = [stage("H", 1, "10.10", qualified="Q"), stage("SF", None, None)]
+        self.assertClean(self.athletics("M-100", *stages, status="IN_PROGRESS"))
+        self.assertOneProblem(self.athletics("M-100", *stages), "event status is FINISHED")
+
+    def test_weightlifting_parts_add_up(self):
+        self.assertOneProblem(self.check("WEIGHTLIFTING", chanu(mark="199")), "87 + 111 is not the total 199")
+        self.assertOneProblem(self.check("WEIGHTLIFTING", chanu(parts=[{"label": "Snatch", "mark": "87"}])), "parts must hold all of")
+        bomb_out = placing_entry("WEIGHTLIFTING", "W49", [stage("F", None, None, status="NT", parts=[{"label": "Snatch", "mark": "84"}])])
+        self.assertClean(self.check("WEIGHTLIFTING", bomb_out))
+        self.assertOneProblem(self.athletics("M-100", stage("F", 4, "10.10", parts=[])), "parts are not used")
+
+    def test_a_better_place_never_has_a_worse_mark(self):
+        def javelin(name, place, mark):
+            return placing_entry("ATHLETICS", "M-JT", [stage("F", place, mark, "m")], [name])
+        self.assertClean(self.check("ATHLETICS", javelin("Yashvir Singh", 2, "85.72"), javelin("Rohit Yadav", 3, "84.35")))
+        self.assertOneProblem(self.check("ATHLETICS", javelin("A", 2, "84.35"), javelin("B", 3, "85.72")), "has a worse mark")
+
+    def podium(self, *rows, entry_=None, code="W-100"):
+        rows = [{"place": p, "athletes": [a], "country": c, "mark": m} for p, a, c, m in rows]
+        return self.check("ATHLETICS", entry_ or pereira(), medals=True, podium={code: rows})
+
+    def test_podium_agrees_with_our_entries(self):
+        gold, bronze = (1, "Winner", "CHN", "11.10"), (3, "Third", "JPN", "11.30")
+        self.assertClean(self.podium(gold, (2, "Shanti Pereira", "SGP", "11.21"), bronze))
+        self.assertOneProblem(self.podium(gold, bronze), "lacks our entry placed 2")
+        self.assertProblem(self.podium(gold, (2, "Someone Else", "SGP", "11.21"), bronze), "no entry of ours has that place")
+        self.assertOneProblem(self.podium((1, "Winner", "CHN", "11.50"), (2, "Shanti Pereira", "SGP", "11.21")), "has a worse mark")
+        self.assertProblem(self.podium(gold, code="M-100"), "no entry of ours in that discipline")
+
+    def test_podium_only_in_a_placing_sport(self):
+        ev = score_event("BOXING", [score_entry(BOX_M60, [score_match("QF", "LOSS", [[1, 4]])])], podium={})
+        self.assertOneProblem(score_errors([ev]), "podium only belongs")
+
+    def test_crews_name_their_athletes(self):
+        def relay(count):
+            return self.check("ATHLETICS", placing_entry("ATHLETICS", "W-4X400", [stage("F", 1, "3:30.10")], [f"Runner {n}" for n in range(count)]))
+        self.assertClean(relay(4))
+        self.assertClean(relay(6))
+        self.assertOneProblem(relay(3), "expects 4 to 6 athlete(s)")
 
 
 if __name__ == "__main__":
